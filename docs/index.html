@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cloración salina · Visor 3D</title>
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="./css/visor.css">
+<script type="module" src="./js/visor.js"></script>
+</head>
+<body>
+<header>
+ <div class="brand"><span class="logo"><i data-icon="Waves"></i></span><h1>Cloración salina</h1><span class="tag">Visor 3D</span></div>
+ <nav id="models" aria-label="Instalación"><button data-key="as-is" aria-pressed="false">Estado actual</button><button data-key="to-be" aria-pressed="true">Propuesta</button><button data-key="compare" aria-pressed="false"><i data-icon="Columns2"></i>Comparar</button></nav>
+ <div class="tools"><a id="quote" href="./presupuesto.html" aria-label="Solicitud de presupuesto" title="Solicitud de presupuesto"><i data-icon="ClipboardList"></i><span>Presupuesto</span></a><button id="book" aria-label="Catálogo técnico" title="Catálogo técnico"><i data-icon="BookOpen"></i><span>Catálogo</span></button><button id="help"><i data-icon="CircleHelp"></i><span>Ayuda</span></button><button id="full" title="Pantalla completa" aria-label="Pantalla completa"><i data-icon="Maximize"></i></button></div>
+</header>
+<main>
+ <aside id="panel" aria-label="Explorador de componentes">
+  <div class="row"><nav id="tabs" aria-label="Explorador">
+   <button id="partsTab" aria-pressed="true"><i data-icon="List"></i>Componentes</button>
+   <button id="layersTab" aria-pressed="false"><i data-icon="Layers"></i>Capas</button>
+  </nav><button id="closepanel" title="Ocultar componentes" aria-label="Ocultar componentes"><i data-icon="PanelLeftClose"></i></button></div>
+  <label class="search"><i data-icon="Search"></i><input id="query" type="search" placeholder="Buscar componente" aria-label="Buscar componente"></label>
+  <div class="caption">Sistemas <span id="count"></span></div>
+  <div id="list"></div>
+  <div id="layers" hidden>
+   <div class="row"><strong>Visibilidad</strong><button id="restore"><i data-icon="RotateCcw"></i>Restaurar</button></div>
+   <div id="layersList"></div>
+   <p class="hint">Usa el ojo para ocultar una capa. Las capas atenuadas dejan seleccionar y medir las piezas que hay detrás.</p>
+  </div>
+  <footer><i data-icon="MousePointer2"></i><span>Selecciona una pieza en el modelo o en la lista para ver sus detalles.</span></footer>
+ </aside>
+ <section id="stage" aria-label="Vista tridimensional">
+  <button id="openpanel" class="float" aria-label="Mostrar componentes y capas" title="Mostrar componentes y capas"><i data-icon="PanelLeftOpen"></i><span id="panelText">Componentes</span></button>
+  <canvas id="scene" tabindex="0" aria-label="Modelo 3D interactivo. Usa las flechas para girar, más y menos para ampliar o reducir."></canvas>
+  <div id="comparison" hidden>
+   <div id="legend" class="float" role="group" aria-label="Filtrar por estado">
+    <button data-filter="conservado" aria-pressed="true">Conservados <b></b></button>
+    <button data-filter="nuevo" aria-pressed="true">Nuevos <b></b></button>
+    <button data-filter="modificado" aria-pressed="true">Modificados <b></b></button>
+    <button data-filter="retirado" aria-pressed="true">Retirados <b></b></button>
+    <button id="palette" title="Ver colores originales" aria-label="Ver colores originales" aria-pressed="true"><i data-icon="Palette"></i></button>
+   </div>
+   <div id="divide"></div>
+   <div id="before" class="compareTitle">Estado actual</div>
+   <div id="after" class="compareTitle">Propuesta</div>
+  </div>
+  <div id="labels"></div>
+  <svg id="overlay" aria-hidden="true"></svg>
+  <div id="meter" class="float" hidden>
+   <div><small>Medición 3D · orientativa</small><output id="distance" aria-live="polite"></output><div id="deltas"></div></div>
+   <button id="undo" title="Deshacer punto" aria-label="Deshacer punto"><i data-icon="Undo2"></i></button>
+   <button id="erase" title="Borrar medidas" aria-label="Borrar medidas"><i data-icon="Trash2"></i></button>
+   <button id="stop" title="Salir de medición" aria-label="Salir de medición"><i data-icon="X"></i></button>
+  </div>
+  <svg id="axes" viewBox="-45 -45 90 90" aria-hidden="true"></svg>
+  <div id="load" role="status"><span class="spinner"></span><span id="message">Cargando modelo…</span><button hidden id="retry">Reintentar</button></div>
+  <div class="zoom float"><button id="ruler" title="Medir distancia" aria-label="Medir distancia" aria-pressed="false"><i data-icon="Ruler"></i></button><button id="plus" title="Acercar" aria-label="Acercar"><i data-icon="Plus"></i></button><button id="minus" title="Alejar" aria-label="Alejar"><i data-icon="Minus"></i></button><button id="reset" title="Restablecer vista" aria-label="Restablecer vista"><i data-icon="RotateCcw"></i></button></div>
+  <article class="float" hidden id="info" aria-live="polite">
+   <div class="row"><small id="system"></small><button id="clear" aria-label="Cerrar ficha"><i data-icon="X"></i></button></div>
+   <div id="status" hidden></div><h3 id="name"></h3><div id="ref"></div><button id="sheet">Ficha técnica</button><button id="focus"><i data-icon="Scan"></i>Enfocar pieza</button>
+  </article>
+  <nav class="float" id="views" aria-label="Vistas de cámara">
+   <button data-view="iso" aria-pressed="true"><i data-icon="Box"></i>Isométrica</button>
+   <button data-view="top" aria-pressed="false"><i data-icon="Grid2x2"></i>Superior</button>
+   <button data-view="front" aria-pressed="false"><i data-icon="PanelTop"></i>Frontal</button>
+   <button data-view="side" aria-pressed="false"><i data-icon="PanelRight"></i>Lateral</button>
+  </nav>
+ </section>
+</main>
+<dialog id="catalogue" aria-labelledby="bookTitle">
+<div class="row"><button id="backList">‹ Lista</button><h2 id="bookTitle">Catálogo técnico</h2><button id="closeBook" aria-label="Cerrar catálogo"><i data-icon="X"></i></button></div>
+<div id="browse"><input type="search" id="lookup" aria-label="Buscar en catálogo" placeholder="Equipo, marca o referencia…">
+<select id="scope" aria-label="Filtrar por instalación"><option value="">Ambas instalaciones</option><option value="as-is">Estado actual</option><option value="to-be">Propuesta</option></select>
+<div id="families"></div></div><article id="detail"></article></dialog>
+<dialog id="guide">
+ <div class="row"><h2>Cómo explorar el modelo</h2><button id="dismiss" aria-label="Cerrar ayuda"><i data-icon="X"></i></button></div>
+ <p>Alterna entre Estado actual y Propuesta para comparar la misma vista de la arqueta.</p>
+ <dl><dt>Comparar</dt><dd>Las dos vistas comparten cámara. Pulsa una categoría para ocultarla o recuperarla y usa la paleta para ver los colores originales. La selección se marca en azul en ambas versiones cuando existe en las dos. Los recuentos corresponden a objetos 3D según sus identificadores y geometría, sin flechas ni rótulos. Se ignoran diferencias geométricas inferiores a 0,5 mm y cambios solo de material visual. Los recuentos no son cantidades de compra. Para medir, vuelve a una vista individual.</dd><dt>Girar</dt><dd>Arrastra con el ratón o con un dedo. También puedes usar las flechas del teclado.</dd>
+ <dt>Desplazar</dt><dd>Arrastra con el botón derecho o con dos dedos.</dd>
+ <dt>Acercar y alejar</dt><dd>Usa la rueda, pellizca la pantalla o pulsa + y −.</dd>
+ <dt>Examinar una pieza</dt><dd>Selecciónala en el visor o búscala por nombre o referencia. Pulsa «Enfocar pieza» para verla de cerca.</dd>
+ <dt>Capas</dt><dd>Oculta sistemas, atenúa las paredes y activa los rótulos o las flechas de circulación. Al acercarte aparecen más rótulos.</dd>
+ <dt>Medir distancias</dt><dd>Pulsa la regla y marca dos superficies. Verás la distancia recta y las diferencias por eje en milímetros. Puedes mover la cámara entre puntos y añadir más medidas. Ocultar una capa borra las medidas que dependen de ella. Esc sale del modo de medición.</dd>
+ <dt>Volver al inicio</dt><dd>Pulsa la flecha circular o la tecla R. Esc cierra la selección.</dd></dl>
+ <p class="note">Anteproyecto para presupuestos. Las medidas y la viabilidad del montaje requieren comprobación en obra.</p>
+</dialog>
+</body></html>

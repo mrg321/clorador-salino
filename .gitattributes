@@ -1,0 +1,4 @@
+*.glb binary
+*.wasm binary
+*.py text eol=lf
+*.mjs text eol=lf

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "control",
+    "titulo": "Control y sondas",
+    "modelo": "Zodiac · Ei² iQ",
+    "datos": "El proyecto incluye pH y ORP. Carcasa modelada de 250 × 330 × 106 mm.",
+    "revisar": "Precisar versión para 60 m³, opciones de regulación, flujostato y compatibilidad con la célula y la bomba externa.",
+    "fuente": "Ficha Zodiac",
+    "url": "https://www.zodiac-poolcare.es/productos/tratamiento-del-agua/cloradores-salinos/ei-iq-p"
+  },
+  {
+    "id": "cell",
+    "titulo": "Célula de electrólisis",
+    "modelo": "Zodiac · GenSalt OE iQ",
+    "datos": "El modelo representa una célula Quick Fix en la derivación de Ø50 mm.",
+    "revisar": "La denominación difiere de la del controlador. Confirmar la referencia del conjunto y el espacio de extracción."
+  },
+  {
+    "id": "sample",
+    "titulo": "Prefiltro de análisis",
+    "modelo": "EMEC · NFILS/60",
+    "datos": "Vaso de 5″, malla lavable de 60 µm y conexiones de 6 × 8 mm. Código del modelo 108.1062.1.",
+    "revisar": "Verificar el caudal desde la toma anterior al filtro de arena y el espacio para desenroscar el vaso.",
+    "fuente": "Ficha EMEC",
+    "url": "https://www.emecpumps.com/product/accessories/?emec_documento=Datasheets%2FAccessori%2Finglese%2Fnfil_eng.pdf#page=1"
+  },
+  {
+    "id": "probe",
+    "titulo": "Portasondas doble",
+    "modelo": "Microdos · 11.100.366",
+    "datos": "Dos posiciones para pH y ORP. El circuito recibe agua del EMEC y la devuelve por la toma A.",
+    "revisar": "Comprobar conexiones y contenido del kit para evitar duplicar válvulas y collarines.",
+    "fuente": "Despiece comercial",
+    "url": "https://www.piscines-online.com/pieces-detachees/porte-sonde-2-positions.html"
+  },
+  {
+    "id": "acid",
+    "titulo": "Bomba peristáltica",
+    "modelo": "SEKO · PE WTD",
+    "datos": "Caudal nominal de 1,5 l/h. El modelo incluye impulsión de PE 4 × 6 mm y aspiración hacia un depósito exterior.",
+    "revisar": "Confirmar mando desde Zodiac, contrapresión admisible y posición del inyector respecto a la célula.",
+    "fuente": "Ficha Quimipool",
+    "url": "https://www.quimipool.com/products/bomba-peristaltica-15-lts-h"
+  },
+  {
+    "id": "saddle",
+    "titulo": "Collarines de toma",
+    "modelo": "Cepex · PP53 · 05141",
+    "datos": "Ø50 × ½″, PN10, dos pernos. Longitud axial de 52 mm, ancho de 103 mm y altura de 84 mm. La propuesta incluye tres collarines con sus fijaciones.",
+    "revisar": "Comprobar holgura de los pernos y compatibilidad de las juntas con el ácido en la inyección.",
+    "fuente": "Catálogo Cepex · p. 658",
+    "url": "https://www.cepex.com/de/wp-content/uploads/2017/07/1-cepextechnicalcatalogue.pdf#page=658"
+  },
+  {
+    "id": "pump",
+    "titulo": "Bomba de filtración",
+    "modelo": "ESPA · Silen 75 Mono",
+    "datos": "0,75 CV. Referencia probable 97463. En Blender ocupa unos 495 × 238 × 319 mm con uniones.",
+    "revisar": "Cotejar la placa de la versión antigua y comprobar la extracción del cesto y del motor.",
+    "fuente": "Enlace de compra",
+    "url": "https://www.amazon.es/dp/B00GWESRH6"
+  },
+  {
+    "id": "sand",
+    "titulo": "Filtro de arena",
+    "modelo": "Equipo existente",
+    "datos": "Incluye depósito, tapa y manómetro. La geometría reproduce las fotografías de la arqueta.",
+    "revisar": "Identificar modelo y comprobar diámetro máximo y altura libre sobre la tapa."
+  },
+  {
+    "id": "selector",
+    "titulo": "Válvula selectora",
+    "modelo": "Multipuerto lateral",
+    "datos": "Conexiones al filtro, retorno y desagüe.",
+    "revisar": "Confirmar orientación de las bocas y recorrido de la palanca."
+  },
+  {
+    "id": "dose",
+    "titulo": "Dosificador y bypass",
+    "modelo": "Equipo existente",
+    "datos": "Derivación con entrada y salida independientes.",
+    "revisar": "Confirmar el uso previsto y el acceso a la tapa."
+  },
+  {
+    "id": "power",
+    "titulo": "Cuadro y alimentación",
+    "modelo": "Neoteck · HT-18WAY",
+    "datos": "Referencia gráfica de 18 módulos IP65. Caja estimada de 365 × 205 × 110 mm. Incluye en el visor los conductos y el cable al motor.",
+    "revisar": "Identificar la caja instalada y verificar capacidad disponible y apertura de la puerta."
+  },
+  {
+    "id": "cepex",
+    "titulo": "Codos, tes y cruz",
+    "modelo": "Cepex · PVC-U",
+    "datos": "Codos H/H 01716 y 01713 de Ø50 y Ø25 mm, con 57 y 33 mm del eje a la boca. Tes 01784 y 01781 de 114 y 66 mm. Te reducida 01822 y cruz 02235.",
+    "revisar": "Contrastar las piezas existentes con las referencias geométricas antes de comprar.",
+    "fuente": "Catálogo Cepex",
+    "url": "https://www.cepex.com/wp-content/uploads/2017/07/Cepex-PVC-fittings.pdf"
+  },
+  {
+    "id": "gf",
+    "titulo": "Codo de reducción",
+    "modelo": "GF · 721 100 310",
+    "datos": "Codo macho-hembra Ø50 × 40 mm, PN16. Cotas L y L1 de 57 y 67 mm.",
+    "revisar": "Comprobar diámetros y profundidad de encaje.",
+    "fuente": "Catálogo GF · p. 21",
+    "url": "https://irp.cdn-website.com/4495b5ac/files/uploaded/PR_PVC_U.pdf#page=21"
+  },
+  {
+    "id": "elbow",
+    "titulo": "Codos de aspiración",
+    "modelo": "Hidroten · 01004 y 01744",
+    "datos": "Geometría aproximada. El modelo usa 56,5 mm de eje a boca para el 01004.",
+    "revisar": "Verificar las inserciones reales y las piezas macho-hembra sin referencia."
+  },
+  {
+    "id": "valve",
+    "titulo": "Llaves de paso",
+    "modelo": "Válvulas de bola",
+    "datos": "La selección incluye las piezas de maniobra y sus uniones.",
+    "revisar": "Comprobar longitud entre uniones y espacio de giro de las palancas."
+  },
+  {
+    "id": "site",
+    "titulo": "Arqueta y repisa",
+    "modelo": "Obra existente",
+    "datos": "Boca medida de 945 × 1115 mm. Las paredes se estrechan hacia el suelo.",
+    "revisar": "Medir el espacio útil a la altura de cada montaje y comprobar la repisa."
+  },
+  {
+    "id": "pipes",
+    "titulo": "Tuberías y uniones",
+    "modelo": "Red hidráulica",
+    "datos": "La red principal se representa en Ø50 mm, con ramales auxiliares y un tramo flexible en el retorno.",
+    "revisar": "Replantear longitudes, inserciones y radio del flexible en obra."
+  }
+]

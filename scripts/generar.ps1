@@ -1,0 +1,25 @@
+param([string]$Blender="C:\Program Files\Blender Foundation\Blender 5.3\blender.exe")
+$ErrorActionPreference='Stop'
+Push-Location (Split-Path -Parent $PSScriptRoot)
+try {
+    foreach ($folder in 'documentacion/mediciones','docs/modelos','docs/datos','docs/lib/draco') {
+        New-Item -ItemType Directory -Force $folder | Out-Null
+    }
+    foreach ($v in 'AS_IS2','TO_BE7') {
+        if (!(Test-Path "blender/$v.blend")) {throw "Falta blender/$v.blend"}
+        foreach ($script in 'exportar_modelos','validar_modelos') {
+            $log="documentacion/$v-$script.log"
+            Write-Host "$script $v"
+            & $Blender -b --factory-startup --disable-autoexec "blender/$v.blend" --python-exit-code 1 -P "scripts/$script.py" *> $log
+            if ($LASTEXITCODE) {Get-Content $log -Tail 18; throw "Consulta $log"}
+        }
+    }
+    & $Blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P scripts/comparar_modelos.py *> documentacion/comparar.log
+    if ($LASTEXITCODE) {throw 'Consulta documentacion/comparar.log'}
+    node scripts/validar.mjs
+    if ($LASTEXITCODE) {throw 'Error de validación'}
+    Copy-Item node_modules/three/examples/jsm/libs/draco/gltf/* docs/lib/draco/
+    Copy-Item node_modules/three/LICENSE docs/lib/LICENSE-three.txt
+} finally {
+    Pop-Location
+}
