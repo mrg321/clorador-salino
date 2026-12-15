@@ -56,7 +56,7 @@ try{
    await click('[data-key=compare]');
    await page.waitForSelector('[data-key=compare][aria-pressed=true]');
    assert.equal(await page.locator('#count').textContent(),'534 elementos');
-   assert.deepEqual(await page.locator('[data-filter] b').allTextContents(),['267','257','7','3']);
+   assert.deepEqual(await page.locator('[data-filter] b').allTextContents(),['273','256','2','3']);
    await snap(phone?'comparacion-movil':'comparacion');
    const pin=async (x,y)=>phone?page.touchscreen.tap(x,y):page.mouse.click(x,y);
    if(phone)await pin(191,344);else await pin(558,458);
@@ -68,7 +68,7 @@ try{
    console.log('Propuesta',await page.locator('#name').textContent());
    await click('#clear');
    await click('[data-filter=conservado]');
-   assert.equal(await page.locator('#count').textContent(),'267 elementos');
+   assert.equal(await page.locator('#count').textContent(),'261 elementos');
    await click('[data-view=top]');
    await snap(phone?'cambios-movil':'cambios');
    await click('#palette');await click('#palette');
@@ -149,7 +149,7 @@ try{
      await page.keyboard.press('r');
    }
    await click('[data-key=as-is]');await page.waitForSelector('[data-key=as-is][aria-pressed=true]');
-   assert.equal(await page.locator('#count').textContent(),'306 elementos');
+   assert.equal(await page.locator('#count').textContent(),'307 elementos');
    if(phone)await click('#openpanel');
    await click('#layersTab');
    await click('[data-eye=paredes]');

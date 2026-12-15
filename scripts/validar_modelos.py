@@ -15,6 +15,11 @@ def bounds(o,dg):
     e.to_mesh_clear()
     return np.array([v.min(0),v.max(0)])
 assert bpy.app.background
+if key == 'as-is':
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from tramo_frontal import separar_tramo_frontal
+    separar_tramo_frontal()
 dg=bpy.context.evaluated_depsgraph_get()
 original={o.name:bounds(o,dg) for o in bpy.context.scene.objects if o.visible_get() and o.type in ('MESH','CURVE','FONT')}
 assert set(original)=={r['nombre'] for r in rows.values()}

@@ -37,6 +37,10 @@ def material(m):
     return mat
 
 sc=bpy.context.scene
+if key == 'as-is':
+    sys.path.insert(0, str(root/'scripts'))
+    from tramo_frontal import separar_tramo_frontal
+    separar_tramo_frontal()
 objects=[o for o in sc.objects if o.visible_get() and o.type in ('MESH','CURVE','FONT')]
 bpy.ops.object.select_all(action='DESELECT')
 bpy.context.view_layer.update()
