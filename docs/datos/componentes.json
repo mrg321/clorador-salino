@@ -3,7 +3,7 @@
   "modelos": {
     "as-is": {
       "archivo": "modelos/as-is.glb",
-      "bytes": 2942604,
+      "bytes": 2942956,
       "piezas": 307,
       "materiales": 26,
       "transparentes": 1,
@@ -11,7 +11,7 @@
     },
     "to-be": {
       "archivo": "modelos/to-be.glb",
-      "bytes": 4632380,
+      "bytes": 4632352,
       "piezas": 569,
       "materiales": 44,
       "transparentes": 6,
@@ -19,9 +19,9 @@
     }
   },
   "totales": {
-    "conservado": 290,
+    "conservado": 291,
     "nuevo": 265,
-    "modificado": 14,
+    "modificado": 13,
     "retirado": 3
   },
   "piezas": {
@@ -529,14 +529,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            351.542,
-            561.022,
-            334.203
+            353.373,
+            563.098,
+            334.201
           ],
           [
-            402.495,
-            598.609,
-            390.649
+            402.489,
+            600.918,
+            389.374
           ]
         ],
         "referencia": "01713"
@@ -546,14 +546,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            351.542,
-            561.022,
-            334.203
+            353.373,
+            563.098,
+            334.201
           ],
           [
-            402.495,
-            598.609,
-            390.649
+            402.489,
+            600.918,
+            389.374
           ]
         ],
         "referencia": "01713"
@@ -4579,7 +4579,7 @@
       }
     },
     "entrada-bypass-dosificador-tramo-visible": {
-      "estado": "modificado",
+      "estado": "conservado",
       "as-is": {
         "nombre": "Entrada bypass dosificador · tramo visible",
         "sistema": "hidraulica",
@@ -4591,7 +4591,7 @@
           ],
           [
             416.658,
-            595.367,
+            597.543,
             691.002
           ]
         ]
@@ -4607,7 +4607,7 @@
           ],
           [
             416.658,
-            595.367,
+            597.543,
             691.002
           ]
         ]
