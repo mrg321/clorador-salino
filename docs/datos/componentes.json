@@ -11,7 +11,7 @@
     },
     "to-be": {
       "archivo": "modelos/to-be.glb",
-      "bytes": 4576184,
+      "bytes": 4576360,
       "piezas": 569,
       "materiales": 44,
       "transparentes": 6,
@@ -19,9 +19,9 @@
     }
   },
   "totales": {
-    "conservado": 283,
+    "conservado": 285,
     "nuevo": 266,
-    "modificado": 20,
+    "modificado": 18,
     "retirado": 3
   },
   "piezas": {
@@ -1556,7 +1556,7 @@
       }
     },
     "dosificador-boca-de-salida": {
-      "estado": "modificado",
+      "estado": "conservado",
       "as-is": {
         "nombre": "Dosificador · boca de salida",
         "sistema": "equipos",
@@ -1578,14 +1578,14 @@
         "sistema": "equipos",
         "limites_mm": [
           [
-            485.144,
-            304.058,
-            18.401
+            484.476,
+            303.427,
+            18.117
           ],
           [
-            538.856,
-            375.942,
-            49.599
+            531.167,
+            373.873,
+            49.883
           ]
         ]
       }
@@ -14002,7 +14002,7 @@
       }
     },
     "selectora-boca-de-retorno": {
-      "estado": "modificado",
+      "estado": "conservado",
       "as-is": {
         "nombre": "Selectora · boca de retorno",
         "sistema": "equipos",
@@ -14024,13 +14024,13 @@
         "sistema": "equipos",
         "limites_mm": [
           [
-            595.056,
-            231.097,
+            594.156,
+            231.033,
             392
           ],
           [
-            678.836,
-            313.631,
+            677.92,
+            313.601,
             448
           ]
         ]
