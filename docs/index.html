@@ -4,8 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cloración salina · Visor 3D</title>
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="./css/visor.css">
-<script type="module" src="./js/visor.js"></script>
+<link rel="stylesheet" href="./css/visor.css?v=compare2">
+<script type="module" src="./js/visor.js?v=compare2"></script>
 </head>
 <body>
 <header>
@@ -42,7 +42,10 @@
    </div>
    <div id="divide"></div>
    <div id="before" class="compareTitle">Estado actual</div>
-   <select id="after" class="compareTitle" aria-label="Propuesta para comparar"><option value="to-be">Propuesta Zodiak</option><option value="salttek">Propuesta SaltTek</option></select>
+   <div id="after" class="compareTitle" role="group" aria-label="Propuesta para comparar">
+    <button data-proposal="to-be" aria-pressed="true">Zodiak</button>
+    <button data-proposal="salttek" aria-pressed="false">SaltTek</button>
+   </div>
   </div>
   <div id="labels"></div>
   <svg id="overlay" aria-hidden="true"></svg>
@@ -74,7 +77,7 @@
 <div id="families"></div></div><article id="detail"></article></dialog>
 <dialog id="guide">
  <div class="row"><h2>Cómo explorar el modelo</h2><button id="dismiss" aria-label="Cerrar ayuda"><i data-icon="X"></i></button></div>
- <p>Alterna entre las tres instalaciones para conservar la misma vista. En Comparar, elige Zodiak o SaltTek en el selector situado sobre el modelo de la propuesta.</p>
+ <p>Alterna entre las tres instalaciones para conservar la misma vista. En Comparar, elige Zodiak o SaltTek con los botones situados sobre el modelo de la propuesta.</p>
  <dl><dt>Comparar</dt><dd>Las dos vistas comparten cámara. Pulsa una categoría para ocultarla o recuperarla y usa la paleta para ver los colores originales. La selección se marca en azul en ambas versiones cuando existe en las dos. Los recuentos corresponden a objetos 3D según sus identificadores y geometría, sin flechas ni rótulos. Se ignoran diferencias geométricas inferiores a 0,5 mm y cambios solo de material visual. Los recuentos no son cantidades de compra. Para medir, vuelve a una vista individual.</dd><dt>Girar</dt><dd>Arrastra con el ratón o con un dedo. También puedes usar las flechas del teclado.</dd>
  <dt>Desplazar</dt><dd>Arrastra con el botón derecho o con dos dedos.</dd>
  <dt>Acercar y alejar</dt><dd>Usa la rueda, pellizca la pantalla o pulsa + y −.</dd>

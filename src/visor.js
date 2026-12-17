@@ -258,18 +258,22 @@ $('focus').onclick=()=>{
 $('plus').onclick=()=>zoom(1.25);$('minus').onclick=()=>zoom(.8);
 $('reset').onclick=()=>{unclip();pick(null);view('iso')};
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{unclip();view(b.dataset.view)});
+const params=new URLSearchParams(location.search);
+const proposalButtons=document.querySelectorAll('[data-proposal]');
+let proposal=params.get('propuesta')==='salttek'?'salttek':'to-be';
 let request=0;
 async function load(key){
+ if(key==='salttek'||key==='to-be')proposal=key;
  const seq=++request;
  $('load').hidden=false;$('retry').hidden=true;$('message').textContent='Cargando modelo…';
  $('load').firstElementChild.hidden=false;
  try{
    if(!renderer)init();
    if(!catalog){
-     const res=await fetch('./datos/componentes.json');if(!res.ok)throw Error(res.status);
+     const res=await fetch('./datos/componentes.json?v=compare2');if(!res.ok)throw Error(res.status);
      catalog=await res.json();
    }
-   const keys=key==='compare'?['as-is',$('after').value]:[key];
+   const keys=key==='compare'?['as-is',proposal]:[key];
    const loaded=await Promise.all(keys.map(k=>{
      if(!cache.has(k))cache.set(k,loader.loadAsync('./'+catalog.modelos[k].archivo)
        .catch(err=>{cache.delete(k);throw err}));
@@ -278,7 +282,7 @@ async function load(key){
    if(seq!==request)return;
    meter.stop();pick(null);unclip();
    for(const root of roots)scene.remove(root);
-   if(key==='salttek'||key==='to-be')$('after').value=key;
+   for(const btn of proposalButtons)btn.setAttribute('aria-pressed',btn.dataset.proposal===proposal);
    version=key;split=key==='compare';roots=loaded.map(g=>g.scene);
    model=roots[0];scene.add(...roots);
    groupsById=new Map();
@@ -352,13 +356,16 @@ document.addEventListener('keydown',e=>{
    camera.position.setFromSpherical(s).add(controls.target);controls.update();
  }
 });
-const openSheet=setup(async()=>catalog||await (await fetch('./datos/componentes.json')).json(),async(key,id)=>{
+const openSheet=setup(async()=>catalog||await (await fetch('./datos/componentes.json?v=compare2')).json(),async(key,id)=>{
  if(version!==key)await load(key);
  const entry=entries.find(e=>e.id===id);
  if(version===key&&entry){pick(entry);$('focus').click()}
 });
 $('sheet').onclick=()=>openSheet(selected.id);
-$('after').onchange=()=>load('compare');
-const vista=new URLSearchParams(location.search).get('vista');
+for(const btn of proposalButtons)btn.onclick=()=>{
+ proposal=btn.dataset.proposal;
+ load('compare');
+};
+const vista=params.get('vista');
 if(vista==='catalogo')openSheet();
 load(['compare','salttek','as-is'].includes(vista)?vista:version);

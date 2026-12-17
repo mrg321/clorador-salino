@@ -28,7 +28,7 @@ Cambiar de modelo o salir del modo de medición elimina las medidas. Ocultar o a
 
 ## Comparar los modelos
 
-La pestaña **Comparar** muestra el estado actual junto a la última propuesta seleccionada (Zodiak al iniciar). El selector sobre la propuesta permite cambiar entre Zodiak y SaltTek. Cada propuesta tiene sus propios estados y recuentos. El visor usa una sola cámara y dos áreas de dibujo a la misma escala. En móvil vertical se apilan. Se puede girar, desplazar, ampliar, seleccionar y enfocar una misma pieza en ambas versiones. Las capas físicas se aplican a las dos. La regla, las flechas y los rótulos están disponibles en las vistas individuales.
+La pestaña **Comparar** muestra el estado actual junto a la última propuesta seleccionada (Zodiak al iniciar). Los botones sobre la propuesta permiten cambiar entre Zodiak y SaltTek. Para abrir SaltTek directamente, añade `?vista=compare&propuesta=salttek` a la URL del visor. Cada propuesta tiene sus propios estados y recuentos. El visor usa una sola cámara y dos áreas de dibujo a la misma escala. En móvil vertical se apilan. Se puede girar, desplazar, ampliar, seleccionar y enfocar una misma pieza en ambas versiones. Las capas físicas se aplican a las dos. La regla, las flechas y los rótulos están disponibles en las vistas individuales.
 
 Los botones de la leyenda filtran la escena y la lista. Para ver solo las diferencias, desactivar **Conservados**. La paleta alterna entre colores de estado y originales. El azul identifica la selección. Los recuentos por estado son independientes de las capas ocultas.
 

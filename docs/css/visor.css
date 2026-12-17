@@ -210,4 +210,6 @@ aside>.row{margin:14px 9px 14px 14px}
 @media(max-width:710px){
  header #models button{white-space:normal;line-height:1.15;min-width:0;padding:0 2px}
 }
-#after{pointer-events:auto;cursor:pointer;color:var(--accent);border-color:currentColor}
+#after{pointer-events:auto;display:flex;padding:2px;gap:2px;box-shadow:var(--shadow)}
+#after button{min-height:26px;padding:0 10px;border-radius:15px}
+#after button[aria-pressed=true]{background:var(--accent);color:white}

@@ -48,10 +48,11 @@ try{
    assert.equal(await page.innerText('#count'),'750 elementos');
    await click('[data-key=compare]');
    await page.waitForSelector('[data-key=compare][aria-pressed=true]');
-   assert.equal(await page.inputValue('#after'),'salttek');
+   assert.equal(await page.getAttribute('[data-proposal=salttek]','aria-pressed'),'true');
    const bypass=['bypass-entrada-codo-sobre-la-repisa','entrada-bypass-dosificador-tramo-visible'];
-   for(const [proposal,state,count] of [['salttek','modificado','3'],['to-be','conservado','1']]){
-     await page.selectOption('#after',proposal);
+   for(const [proposal,state,count] of [['to-be','conservado','1'],['salttek','modificado','3']]){
+     await click('[data-proposal="'+proposal+'"]');
+     await page.waitForSelector('[data-proposal="'+proposal+'"][aria-pressed=true]');
      await page.waitForSelector('#load[hidden]',{state:'attached'});
      for(const id of bypass)assert.equal(await page.getAttribute('.part[data-id="'+id+'"]','data-state'),state);
      assert.equal(await page.textContent('[data-filter=modificado] b'),count);
