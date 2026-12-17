@@ -10,7 +10,7 @@
 <body>
 <header>
  <div class="brand"><span class="logo"><i data-icon="Waves"></i></span><h1>Cloración salina</h1><span class="tag">Visor 3D</span></div>
- <nav id="models" aria-label="Instalación"><button data-key="as-is" aria-pressed="false">Estado actual</button><button data-key="to-be" aria-pressed="true">Propuesta Zodiak</button><button data-key="salttek" aria-pressed="false">Propuesta SaltTek</button><button data-key="compare" title="Estado actual y Propuesta Zodiak" aria-pressed="false"><i data-icon="Columns2"></i>Comparar</button></nav>
+ <nav id="models" aria-label="Instalación"><button data-key="as-is" aria-pressed="false">Estado actual</button><button data-key="to-be" aria-pressed="true">Propuesta Zodiak</button><button data-key="salttek" aria-pressed="false">Propuesta SaltTek</button><button data-key="compare" title="Comparar con el estado actual" aria-pressed="false"><i data-icon="Columns2"></i>Comparar</button></nav>
  <div class="tools"><a id="quote" href="./presupuesto.html" aria-label="Solicitud de presupuesto" title="Solicitud de presupuesto"><i data-icon="ClipboardList"></i><span>Presupuesto</span></a><button id="book" aria-label="Catálogo técnico" title="Catálogo técnico"><i data-icon="BookOpen"></i><span>Catálogo</span></button><button id="help"><i data-icon="CircleHelp"></i><span>Ayuda</span></button><button id="full" title="Pantalla completa" aria-label="Pantalla completa"><i data-icon="Maximize"></i></button></div>
 </header>
 <main>
@@ -42,7 +42,7 @@
    </div>
    <div id="divide"></div>
    <div id="before" class="compareTitle">Estado actual</div>
-   <div id="after" class="compareTitle">Propuesta Zodiak</div>
+   <select id="after" class="compareTitle" aria-label="Propuesta para comparar"><option value="to-be">Propuesta Zodiak</option><option value="salttek">Propuesta SaltTek</option></select>
   </div>
   <div id="labels"></div>
   <svg id="overlay" aria-hidden="true"></svg>
@@ -74,7 +74,7 @@
 <div id="families"></div></div><article id="detail"></article></dialog>
 <dialog id="guide">
  <div class="row"><h2>Cómo explorar el modelo</h2><button id="dismiss" aria-label="Cerrar ayuda"><i data-icon="X"></i></button></div>
- <p>Alterna entre las tres instalaciones para conservar la misma vista. Comparar muestra el estado actual junto a la propuesta Zodiak.</p>
+ <p>Alterna entre las tres instalaciones para conservar la misma vista. En Comparar, elige Zodiak o SaltTek en el selector situado sobre el modelo de la propuesta.</p>
  <dl><dt>Comparar</dt><dd>Las dos vistas comparten cámara. Pulsa una categoría para ocultarla o recuperarla y usa la paleta para ver los colores originales. La selección se marca en azul en ambas versiones cuando existe en las dos. Los recuentos corresponden a objetos 3D según sus identificadores y geometría, sin flechas ni rótulos. Se ignoran diferencias geométricas inferiores a 0,5 mm y cambios solo de material visual. Los recuentos no son cantidades de compra. Para medir, vuelve a una vista individual.</dd><dt>Girar</dt><dd>Arrastra con el ratón o con un dedo. También puedes usar las flechas del teclado.</dd>
  <dt>Desplazar</dt><dd>Arrastra con el botón derecho o con dos dedos.</dd>
  <dt>Acercar y alejar</dt><dd>Usa la rueda, pellizca la pantalla o pulsa + y −.</dd>

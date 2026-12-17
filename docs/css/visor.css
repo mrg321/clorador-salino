@@ -210,3 +210,4 @@ aside>.row{margin:14px 9px 14px 14px}
 @media(max-width:710px){
  header #models button{white-space:normal;line-height:1.15;min-width:0;padding:0 2px}
 }
+#after{pointer-events:auto;cursor:pointer;color:var(--accent);border-color:currentColor}

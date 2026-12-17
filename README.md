@@ -1,6 +1,6 @@
 # Cloración salina · anteproyecto para proveedores
 
-Modelos de la arqueta existente (AS_IS2) y de la propuesta (TO_BE7). Son representaciones para estudiar la reforma. Las dimensiones de la instalación y la compatibilidad de los equipos requieren comprobación en obra.
+Modelos de la arqueta existente (AS_IS2) y de las propuestas Zodiak (TO_BE7) y SaltTek (TO_BE9_SaltTek). Son representaciones para estudiar la reforma. Las dimensiones de la instalación y la compatibilidad de los equipos requieren comprobación en obra.
 
 ## Abrir el visor
 
@@ -28,7 +28,7 @@ Cambiar de modelo o salir del modo de medición elimina las medidas. Ocultar o a
 
 ## Comparar los modelos
 
-La pestaña **Comparar** usa una sola cámara y dos áreas de dibujo a la misma escala. En móvil vertical se apilan. Se puede girar, desplazar, ampliar, seleccionar y enfocar una misma pieza en ambas versiones. Las capas físicas se aplican a las dos. La regla, las flechas y los rótulos están disponibles en las vistas individuales.
+La pestaña **Comparar** muestra el estado actual junto a la última propuesta seleccionada (Zodiak al iniciar). El selector sobre la propuesta permite cambiar entre Zodiak y SaltTek. Cada propuesta tiene sus propios estados y recuentos. El visor usa una sola cámara y dos áreas de dibujo a la misma escala. En móvil vertical se apilan. Se puede girar, desplazar, ampliar, seleccionar y enfocar una misma pieza en ambas versiones. Las capas físicas se aplican a las dos. La regla, las flechas y los rótulos están disponibles en las vistas individuales.
 
 Los botones de la leyenda filtran la escena y la lista. Para ver solo las diferencias, desactivar **Conservados**. La paleta alterna entre colores de estado y originales. El azul identifica la selección. Los recuentos por estado son independientes de las capas ocultas.
 
@@ -41,11 +41,11 @@ Los botones de la leyenda filtran la escena y la lista. Para ver solo las difere
 
 El cable entre el cuadro y la caja de bornes de la bomba figura como conservado por previsión de reutilización. Su trazado se adapta al bypass. El comparador mantiene ambas geometrías y explica el desvío en la ficha. La excepción solo se aplica mientras coincidan las firmas de los dos equipos de conexión y la referencia del cable. Confirmar la longitud útil en obra.
 
-Cuando cambia la firma de un objeto físico, Blender calcula la mayor distancia observada desde los vértices de una malla hasta la superficie de la otra, en ambos sentidos. El umbral de 0,5 mm evita marcar pequeñas diferencias de representación. Los materiales visuales por sí solos no determinan un cambio de instalación. El script comprueba las huellas SHA-256 de los dos GLB antes de reutilizar la comparación.
+Cuando cambia la firma de un objeto físico, Blender calcula la mayor distancia observada desde los vértices de una malla hasta la superficie de la otra, en ambos sentidos. El umbral de 0,5 mm evita marcar pequeñas diferencias de representación. Los materiales visuales por sí solos no determinan un cambio de instalación. El script comprueba las huellas SHA-256 de los tres GLB antes de reutilizar la comparación.
 
 ## Regenerar en Windows
 
-Se ha probado con Blender 5.3, Node.js 26 y PowerShell 7. Las fuentes privadas se colocan en `blender/AS_IS2.blend` y `blender/TO_BE7.blend`. Para actualizar el proyecto, sustituir esas copias por las versiones guardadas que se quieran comparar.
+Se ha probado con Blender 5.3, Node.js 26 y PowerShell 7. Las fuentes privadas se colocan en `blender/AS_IS2.blend`, `blender/TO_BE7.blend` y `blender/TO_BE9_SaltTek.blend`. Para actualizar el proyecto, sustituir esas copias por las versiones guardadas que se quieran comparar.
 
 ```powershell
 npm ci --ignore-scripts
@@ -56,9 +56,9 @@ El parámetro opcional `-Blender` admite otra ruta al ejecutable. El proceso abr
 
 ## Integración del visor
 
-- `docs/modelos/as-is.glb` y `docs/modelos/to-be.glb` comparten origen y escala. En Three.js se cargan con GLTFLoader y DRACOLoader. Usar la ruta relativa `./lib/draco/` para el decodificador.
+- `docs/modelos/as-is.glb`, `docs/modelos/to-be.glb` y `docs/modelos/salttek.glb` comparten origen y escala. En Three.js se cargan con GLTFLoader y DRACOLoader. Usar la ruta relativa `./lib/draco/` para el decodificador.
 - Cada nodo lleva `extras.id` y `extras.sistema`. El identificador se deriva del nombre de Blender. Mantener nombres estables para comparar versiones.
-- `docs/datos/componentes.json` contiene las piezas, sus límites XYZ de Blender en milímetros y su estado. Para pasar a glTF usar (x, z, −y) dividido por 1000.
+- `docs/datos/componentes.json` contiene las piezas, sus límites XYZ de Blender en milímetros y su estado por propuesta en `comparaciones` (`to-be` y `salttek`). Para pasar a glTF usar (x, z, −y) dividido por 1000.
 - Un cambio de nombre puede aparecer como baja y alta. El catálogo completo incluye las anotaciones, pero el comparador excluye flechas y rótulos. Los tornillos y subpiezas se cuentan por separado. Estas cifras no son cantidades de compra.
 - Los materiales web reproducen colores y opacidades de visualización con sombreado PBR simplificado. La apariencia depende de la iluminación del visor.
 

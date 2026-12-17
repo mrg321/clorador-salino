@@ -230,7 +230,7 @@ function pick(e){
      m.material.opacity=1;m.material.transparent=false;
    }
    $('system').textContent=groups[e.row.sistema][0];$('name').textContent=e.row.nombre;
-   $('ref').textContent=(version!=='salttek'&&catalog.piezas[e.id].nota)||(split&&catalog.piezas[e.id].cambioMaterialVisual?'Material visual diferente':e.row.referencia?'Referencia '+e.row.referencia:(e.row.texto||''));
+   $('ref').textContent=e.change?.nota||(split&&e.change.cambioMaterialVisual?'Material visual diferente':e.row.referencia?'Referencia '+e.row.referencia:(e.row.texto||''));
  }
  document.querySelectorAll('.part').forEach(p=>p.setAttribute('aria-pressed',p.dataset.id===e?.id));
  render();
@@ -269,7 +269,7 @@ async function load(key){
      const res=await fetch('./datos/componentes.json');if(!res.ok)throw Error(res.status);
      catalog=await res.json();
    }
-   const keys=key==='compare'?['as-is','to-be']:[key];
+   const keys=key==='compare'?['as-is',$('after').value]:[key];
    const loaded=await Promise.all(keys.map(k=>{
      if(!cache.has(k))cache.set(k,loader.loadAsync('./'+catalog.modelos[k].archivo)
        .catch(err=>{cache.delete(k);throw err}));
@@ -278,6 +278,7 @@ async function load(key){
    if(seq!==request)return;
    meter.stop();pick(null);unclip();
    for(const root of roots)scene.remove(root);
+   if(key==='salttek'||key==='to-be')$('after').value=key;
    version=key;split=key==='compare';roots=loaded.map(g=>g.scene);
    model=roots[0];scene.add(...roots);
    groupsById=new Map();
@@ -287,7 +288,7 @@ async function load(key){
      const item=catalog.piezas[id],row=item[keys[side]];
      o.visible=false;
      if(split&&['etiquetas','flujo'].includes(row.sistema))return;
-     const entry=byId.get(id)??{id,row,obj:o,meshes:[],objects:[],rows:[],status:split?item.estado:null};
+     const entry=byId.get(id)??{id,row,obj:o,meshes:[],objects:[],rows:[],change:item.comparaciones[keys[1]??key],status:split?item.comparaciones[keys[1]].estado:null};
      entry.objects.push(o);entry.rows.push(row);
      o.traverse(m=>{if(m.isMesh){
        m.userData.side=side;
@@ -336,7 +337,7 @@ canvas.onpointerup=e=>{
  unclip();pick(hit?groupsById.get(hit.object):null);down=null;
 };
 document.addEventListener('keydown',e=>{
- if($('catalogue').open||$('guide').open||e.target.tagName==='INPUT'||!model)return;
+ if($('catalogue').open||$('guide').open||['INPUT','SELECT'].includes(e.target.tagName)||!model)return;
  const k=e.key;
  if(k==='Escape'){meter.stop();unclip();pick(null);if(mobile.matches)togglePanel(false)}
  if(k.toLowerCase()==='r')$('reset').click();
@@ -357,6 +358,7 @@ const openSheet=setup(async()=>catalog||await (await fetch('./datos/componentes.
  if(version===key&&entry){pick(entry);$('focus').click()}
 });
 $('sheet').onclick=()=>openSheet(selected.id);
+$('after').onchange=()=>load('compare');
 const vista=new URLSearchParams(location.search).get('vista');
 if(vista==='catalogo')openSheet();
 load(['compare','salttek','as-is'].includes(vista)?vista:version);
