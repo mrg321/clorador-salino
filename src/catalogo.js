@@ -1,6 +1,9 @@
 import cards from '../docs/datos/catalogo.json' with {type:'json'};
 export function family({nombre:n,sistema:s,referencia:r=''}) {
  if(['flujo','etiquetas'].includes(s))return;
+ if(/^PREMIUM PL-20/.test(n))return 'salt-control';
+ if(/^Salt-TEK/.test(n))return 'salt-cell';
+ if(/^PSD-2/.test(n))return 'psd';
  if(/05141/.test(r)||/^(Microdos · Toma [AB]|SEKO · Inyección) · (Oreja|Tuerca|Perno|Reborde|Rosca|Toma)/.test(n))return 'saddle';
  if(/^(Cepex |0)(?:.*)/.test(r))return 'cepex';
  if(r.startsWith('721'))return 'gf';
@@ -12,7 +15,7 @@ const $=id=>document.getElementById(id);
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 export function setup(getData,show){
  const dlg=$('catalogue'),list=$('families'),detail=$('detail'),query=$('lookup'),scope=$('scope');
- const keys=['to-be','as-is'],labels={'as-is':'Estado actual','to-be':'Propuesta'};
+ const keys=['to-be','salttek','as-is'],labels={'as-is':'Estado actual','to-be':'Propuesta Zodiak',salttek:'Propuesta SaltTek'};
  let groups,active,preferred;
  function draw(target){
   const q=norm(query.value.trim());
@@ -56,7 +59,7 @@ export function setup(getData,show){
   try{
    if(!groups){
     const data=await getData();
-    const items=Object.entries(data.piezas).map(([id,i])=>({id,...i,type:family(i['to-be']||i['as-is'])}));
+    const items=Object.entries(data.piezas).map(([id,i])=>({id,...i,type:family(i['to-be']||i['as-is']||i.salttek)}));
     groups=cards.map(c=>{
      const rows=items.filter(i=>i.type===c.id);
      return {...c,items:rows,index:norm([c.titulo,c.modelo,c.datos,...rows.flatMap(i=>keys.map(k=>i[k]?.nombre))].join(' '))};

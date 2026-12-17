@@ -5,7 +5,7 @@ import numpy as np
 
 root=Path(__file__).resolve().parents[1]
 src=Path(bpy.data.filepath)
-key={'AS_IS2':'as-is','TO_BE7':'to-be'}[src.stem]
+key={'AS_IS2':'as-is','TO_BE7':'to-be','TO_BE9_SaltTek':'salttek'}[src.stem]
 assert bpy.app.background and bpy.context.scene.unit_settings.scale_length==1
 def layer(o):
     n=o.name.lower()
@@ -15,7 +15,8 @@ def layer(o):
     if n.startswith(('ei² iq · sonda','ei² iq · conector','ei² iq · cabezal')): return 'analisis'
     return {'Arqueta':'arqueta','Paredes':'arqueta','Válvulas':'valvulas','Equipos':'equipos',
             'Tuberías':'hidraulica','Cuadro':'electricidad','Microdos':'analisis','EMEC':'analisis',
-            'SEKO':'dosificacion','Zodiac':'electrolisis','Portaelectrodos':'electrolisis',
+            'SEKO':'dosificacion','Zodiac':'electrolisis','PoolClear':'electrolisis',
+            'Aqmatic':'analisis','Sondas':'analisis','Derivación':'analisis','Conexiones':'analisis','Portaelectrodos':'electrolisis',
             'Rótulos':'etiquetas'}[o.users_collection[0].name.split()[0]]
 
 def slug(s):

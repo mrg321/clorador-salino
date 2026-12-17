@@ -1,5 +1,26 @@
 [
   {
+    "id": "salt-control",
+    "titulo": "Control de cloración",
+    "modelo": "PoolClear Salt Tek PREMIUM · PL-20",
+    "datos": "Unidad de control de la propuesta SaltTek.",
+    "revisar": "Confirmar las conexiones de las sondas y el cableado."
+  },
+  {
+    "id": "salt-cell",
+    "titulo": "Portaelectrodos",
+    "modelo": "Salt-TEK · PL 20",
+    "datos": "Conjunto de electrólisis de la propuesta SaltTek.",
+    "revisar": "Comprobar el espacio para extraer los electrodos."
+  },
+  {
+    "id": "psd",
+    "titulo": "Conjunto de análisis",
+    "modelo": "Aqmatic · PSD-2",
+    "datos": "Dos vasos en derivación en el circuito de muestra.",
+    "revisar": "Confirmar las conexiones y el espacio para desmontar los vasos."
+  },
+  {
     "id": "control",
     "titulo": "Control y sondas",
     "modelo": "Zodiac · Ei² iQ",

@@ -5,7 +5,7 @@ try {
     foreach ($folder in 'documentacion/mediciones','docs/modelos','docs/datos','docs/lib/draco') {
         New-Item -ItemType Directory -Force $folder | Out-Null
     }
-    foreach ($v in 'AS_IS2','TO_BE7') {
+    foreach ($v in 'AS_IS2','TO_BE7','TO_BE9_SaltTek') {
         if (!(Test-Path "blender/$v.blend")) {throw "Falta blender/$v.blend"}
         foreach ($script in 'exportar_modelos','validar_modelos') {
             $log="documentacion/$v-$script.log"

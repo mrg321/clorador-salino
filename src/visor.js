@@ -230,7 +230,7 @@ function pick(e){
      m.material.opacity=1;m.material.transparent=false;
    }
    $('system').textContent=groups[e.row.sistema][0];$('name').textContent=e.row.nombre;
-   $('ref').textContent=catalog.piezas[e.id].nota||(split&&catalog.piezas[e.id].cambioMaterialVisual?'Material visual diferente':e.row.referencia?'Referencia '+e.row.referencia:(e.row.texto||''));
+   $('ref').textContent=(version!=='salttek'&&catalog.piezas[e.id].nota)||(split&&catalog.piezas[e.id].cambioMaterialVisual?'Material visual diferente':e.row.referencia?'Referencia '+e.row.referencia:(e.row.texto||''));
  }
  document.querySelectorAll('.part').forEach(p=>p.setAttribute('aria-pressed',p.dataset.id===e?.id));
  render();
@@ -359,4 +359,4 @@ const openSheet=setup(async()=>catalog||await (await fetch('./datos/componentes.
 $('sheet').onclick=()=>openSheet(selected.id);
 const vista=new URLSearchParams(location.search).get('vista');
 if(vista==='catalogo')openSheet();
-load(vista==='compare'?'compare':version);
+load(['compare','salttek','as-is'].includes(vista)?vista:version);

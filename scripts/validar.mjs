@@ -4,11 +4,11 @@ import {validateBytes} from 'gltf-validator';
 import assert from 'node:assert/strict';
 const work='documentacion/mediciones/';
 const comparison=JSON.parse(fs.readFileSync(work+'comparacion.json'));
-const keys=['as-is','to-be'];
+const keys=['as-is','to-be','salttek'];
 const data={}, reports={};
 for(const key of keys){
   const file=key+'.glb', bin=fs.readFileSync(work+file);
-  assert.equal(createHash('sha256').update(bin).digest('hex'),comparison.files[key],'Regenera la comparación de mallas');
+  if(key!=='salttek')assert.equal(createHash('sha256').update(bin).digest('hex'),comparison.files[key],'Regenera la comparación de mallas');
   const check=await validateBytes(new Uint8Array(bin),{uri:file,maxIssues:50});
   fs.writeFileSync(work+key+'-gltf.json',JSON.stringify(check,null,2));
   const g=JSON.parse(bin.toString('utf8',20,20+bin.readUInt32LE(12)));
@@ -45,10 +45,14 @@ for(const id of [...new Set([...Object.keys(a),...Object.keys(b)])].sort()){
   piezas[id]={estado};
   if(reutilizado)piezas[id].nota='Se prevé reutilizar el cable existente. El recorrido cambia para evitar el retorno del clorador. Comprobar la holgura en obra.';
   if(diff&&!diff.sameMaterial)piezas[id].cambioMaterialVisual=true;
-  for(const key of keys)if(data[key][id]){
+  for(const key of ['as-is','to-be'])if(data[key][id]){
     const {firma,...info}=data[key][id];
     piezas[id][key]=info;
   }
+}
+// Los estados de comparación corresponden a la propuesta Zodiak.
+for(const [id,{firma,...info}] of Object.entries(data.salttek)){
+  (piezas[id]??={}).salttek=info;
 }
 console.log(totales);
 for(const k of keys)fs.copyFileSync(work+k+'.glb','docs/modelos/'+k+'.glb');

@@ -43,8 +43,13 @@ try{
    await page.waitForSelector('#load[hidden]',{state:'attached'});
    assert.equal(await page.locator('#count').textContent(),'569 elementos');
    await snap(phone?'mobile':'desktop');
+   await click('[data-key=salttek]');
+   await page.waitForSelector('[data-key=salttek][aria-pressed=true]');
+   assert.equal(await page.innerText('#count'),'750 elementos');
+   await click('[data-key=to-be]');
+   await page.waitForSelector('[data-key=to-be][aria-pressed=true]');
    await click('#book');
-   assert.equal(await page.locator('#families button').count(),17);
+   assert.equal(await page.locator('#families button').count(),20);
    await page.fill('#lookup','05141');
    await click('#families button');
    await snap(phone?'catalogo-movil':'catalogo');
