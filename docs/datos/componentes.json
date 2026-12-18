@@ -19,8 +19,8 @@
     },
     "salttek": {
       "archivo": "modelos/salttek.glb",
-      "bytes": 7187468,
-      "piezas": 750,
+      "bytes": 7301896,
+      "piezas": 757,
       "materiales": 47,
       "transparentes": 6,
       "errorMaximoMm": 0.006683349609375
@@ -34,9 +34,9 @@
       "retirado": 3
     },
     "salttek": {
-      "conservado": 289,
-      "modificado": 15,
-      "nuevo": 446,
+      "conservado": 283,
+      "nuevo": 453,
+      "modificado": 21,
       "retirado": 3
     }
   },
@@ -4110,7 +4110,7 @@
           "estado": "conservado"
         },
         "salttek": {
-          "estado": "modificado"
+          "estado": "conservado"
         }
       },
       "as-is": {
@@ -4156,7 +4156,7 @@
           ],
           [
             416.658,
-            575.54,
+            597.543,
             691.002
           ]
         ]
@@ -4266,13 +4266,13 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            372.559,
-            166.404,
+            372.549,
+            166.407,
             395.182
           ],
           [
-            625.886,
-            290.386,
+            626.846,
+            290.527,
             444.818
           ]
         ]
@@ -5783,13 +5783,13 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            468.95,
-            192.468,
+            468.974,
+            192.563,
             375
           ],
           [
-            596.163,
-            285.496,
+            596.138,
+            285.401,
             450.5
           ]
         ],
@@ -5863,7 +5863,7 @@
           "estado": "conservado"
         },
         "salttek": {
-          "estado": "modificado"
+          "estado": "conservado"
         }
       },
       "as-is": {
@@ -5905,14 +5905,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            363.373,
-            541.098,
-            382.201
+            353.373,
+            563.098,
+            334.201
           ],
           [
-            412.489,
-            578.918,
-            437.375
+            402.489,
+            600.918,
+            389.374
           ]
         ],
         "referencia": "01713"
@@ -12486,14 +12486,14 @@
         "sistema": "electricidad",
         "limites_mm": [
           [
-            225.99,
-            894.416,
-            343.257
+            236.547,
+            894.39,
+            420.003
           ],
           [
-            471.515,
-            1066.83,
-            569.35
+            444.992,
+            1066.854,
+            569.339
           ]
         ]
       }
@@ -15478,7 +15478,7 @@
           "estado": "conservado"
         },
         "salttek": {
-          "estado": "conservado"
+          "estado": "modificado"
         }
       },
       "as-is": {
@@ -15519,13 +15519,13 @@
         "limites_mm": [
           [
             394.5,
-            1055.526,
-            632.153
+            1073.678,
+            707.21
           ],
           [
             403.5,
-            1085.17,
-            661.765
+            1103.322,
+            736.822
           ]
         ]
       }
@@ -15594,7 +15594,7 @@
           "estado": "conservado"
         },
         "salttek": {
-          "estado": "conservado"
+          "estado": "modificado"
         }
       },
       "as-is": {
@@ -15635,13 +15635,13 @@
         "limites_mm": [
           [
             387,
-            1058.398,
-            634.992
+            1076.549,
+            710.049
           ],
           [
             397,
-            1082.299,
-            658.894
+            1100.451,
+            733.951
           ]
         ]
       }
@@ -15652,7 +15652,7 @@
           "estado": "conservado"
         },
         "salttek": {
-          "estado": "conservado"
+          "estado": "modificado"
         }
       },
       "as-is": {
@@ -15693,13 +15693,13 @@
         "limites_mm": [
           [
             403.5,
-            1056.353,
-            632.947
+            1074.504,
+            708.004
           ],
           [
             409.5,
-            1084.344,
-            660.938
+            1102.496,
+            735.996
           ]
         ]
       }
@@ -15768,7 +15768,7 @@
           "estado": "conservado"
         },
         "salttek": {
-          "estado": "conservado"
+          "estado": "modificado"
         }
       },
       "as-is": {
@@ -15814,8 +15814,8 @@
           ],
           [
             393.5,
-            1080.307,
-            656.902
+            1104.109,
+            742.459
           ]
         ]
       }
@@ -15826,7 +15826,7 @@
           "estado": "conservado"
         },
         "salttek": {
-          "estado": "conservado"
+          "estado": "modificado"
         }
       },
       "as-is": {
@@ -15867,13 +15867,13 @@
         "limites_mm": [
           [
             394.5,
-            1064.386,
-            715.685
+            1076.678,
+            744.21
           ],
           [
             403.5,
-            1094.03,
-            745.296
+            1106.322,
+            773.822
           ]
         ]
       }
@@ -15942,7 +15942,7 @@
           "estado": "conservado"
         },
         "salttek": {
-          "estado": "conservado"
+          "estado": "modificado"
         }
       },
       "as-is": {
@@ -15983,13 +15983,13 @@
         "limites_mm": [
           [
             387,
-            1067.257,
-            718.524
+            1079.549,
+            747.049
           ],
           [
             397,
-            1091.159,
-            742.425
+            1103.451,
+            770.951
           ]
         ]
       }
@@ -16000,7 +16000,7 @@
           "estado": "conservado"
         },
         "salttek": {
-          "estado": "conservado"
+          "estado": "modificado"
         }
       },
       "as-is": {
@@ -16041,13 +16041,13 @@
         "limites_mm": [
           [
             403.5,
-            1065.212,
-            716.479
+            1077.504,
+            745.004
           ],
           [
             409.5,
-            1093.203,
-            744.47
+            1105.496,
+            772.996
           ]
         ]
       }
@@ -16116,7 +16116,7 @@
           "estado": "conservado"
         },
         "salttek": {
-          "estado": "conservado"
+          "estado": "modificado"
         }
       },
       "as-is": {
@@ -16162,8 +16162,8 @@
           ],
           [
             393.5,
-            1089.167,
-            740.433
+            1105.794,
+            768.959
           ]
         ]
       }
@@ -16864,14 +16864,14 @@
         "sistema": "flujo",
         "limites_mm": [
           [
-            270.179,
-            522.972,
-            407.252
+            277.325,
+            547.888,
+            383.458
           ],
           [
-            296.695,
-            539.294,
-            420.761
+            306.92,
+            564.644,
+            384.15
           ]
         ]
       }
@@ -16922,14 +16922,14 @@
         "sistema": "flujo",
         "limites_mm": [
           [
-            304.966,
-            708.907,
-            404.21
+            312.5,
+            712,
+            471.5
           ],
           [
-            325.958,
-            750.983,
-            406.24
+            312.5,
+            754,
+            492.5
           ]
         ]
       }
@@ -17928,14 +17928,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            303.259,
-            195.116,
-            342.972
+            310.352,
+            190.444,
+            339.004
           ],
           [
-            371.695,
-            427,
-            435.36
+            375.449,
+            421,
+            429.483
           ]
         ]
       }
@@ -17944,9 +17944,28 @@
       "comparaciones": {
         "to-be": {
           "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
         }
       },
       "to-be": {
+        "nombre": "Retorno salino · tramo elevado entre bomba y filtro",
+        "sistema": "hidraulica",
+        "limites_mm": [
+          [
+            315.5,
+            515,
+            388.415
+          ],
+          [
+            372.642,
+            615,
+            506.818
+          ]
+        ]
+      },
+      "salttek": {
         "nombre": "Retorno salino · tramo elevado entre bomba y filtro",
         "sistema": "hidraulica",
         "limites_mm": [
@@ -17999,7 +18018,7 @@
           ],
           [
             428.716,
-            427,
+            421,
             660.818
           ]
         ]
@@ -18081,14 +18100,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            301.971,
-            428,
-            393.746
+            303.568,
+            422,
+            388.214
           ],
           [
-            358.029,
-            478,
-            610.754
+            372.432,
+            472,
+            612.286
           ]
         ]
       }
@@ -18143,9 +18162,28 @@
       "comparaciones": {
         "to-be": {
           "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
         }
       },
       "to-be": {
+        "nombre": "Racor desmontable Ø50 · manguito fijo",
+        "sistema": "hidraulica",
+        "limites_mm": [
+          [
+            305.5,
+            599,
+            447
+          ],
+          [
+            375.5,
+            643,
+            517
+          ]
+        ]
+      },
+      "salttek": {
         "nombre": "Racor desmontable Ø50 · manguito fijo",
         "sistema": "hidraulica",
         "limites_mm": [
@@ -18166,9 +18204,28 @@
       "comparaciones": {
         "to-be": {
           "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
         }
       },
       "to-be": {
+        "nombre": "Racor desmontable Ø50 · manguito móvil",
+        "sistema": "hidraulica",
+        "limites_mm": [
+          [
+            305.5,
+            643,
+            447
+          ],
+          [
+            375.5,
+            687,
+            517
+          ]
+        ]
+      },
+      "salttek": {
         "nombre": "Racor desmontable Ø50 · manguito móvil",
         "sistema": "hidraulica",
         "limites_mm": [
@@ -18189,9 +18246,28 @@
       "comparaciones": {
         "to-be": {
           "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
         }
       },
       "to-be": {
+        "nombre": "Racor desmontable Ø50 · tuerca estriada",
+        "sistema": "hidraulica",
+        "limites_mm": [
+          [
+            300.087,
+            626,
+            441.587
+          ],
+          [
+            380.913,
+            660,
+            522.413
+          ]
+        ]
+      },
+      "salttek": {
         "nombre": "Racor desmontable Ø50 · tuerca estriada",
         "sistema": "hidraulica",
         "limites_mm": [
@@ -18239,14 +18315,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            300.81,
-            396,
-            337.014
+            313.603,
+            390,
+            333.029
           ],
           [
-            365.486,
-            510,
-            426.416
+            381.471,
+            504,
+            424.052
           ]
         ],
         "referencia": "01784"
@@ -18283,14 +18359,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            294.514,
-            396,
-            578.084
+            294.529,
+            390,
+            576.448
           ],
           [
-            359.19,
-            510,
-            667.486
+            362.397,
+            504,
+            667.471
           ]
         ],
         "referencia": "01784"
@@ -18300,9 +18376,29 @@
       "comparaciones": {
         "to-be": {
           "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
         }
       },
       "to-be": {
+        "nombre": "Retorno salino · Escalón · Subida",
+        "sistema": "hidraulica",
+        "limites_mm": [
+          [
+            316.501,
+            473,
+            338.903
+          ],
+          [
+            376.73,
+            569,
+            423.652
+          ]
+        ],
+        "referencia": "721 100 310"
+      },
+      "salttek": {
         "nombre": "Retorno salino · Escalón · Subida",
         "sistema": "hidraulica",
         "limites_mm": [
@@ -18324,9 +18420,29 @@
       "comparaciones": {
         "to-be": {
           "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
         }
       },
       "to-be": {
+        "nombre": "Retorno salino · Escalón · Salida",
+        "sistema": "hidraulica",
+        "limites_mm": [
+          [
+            310.005,
+            509.5,
+            422.727
+          ],
+          [
+            375.494,
+            597,
+            512.495
+          ]
+        ],
+        "referencia": "01716"
+      },
+      "salttek": {
         "nombre": "Retorno salino · Escalón · Salida",
         "sistema": "hidraulica",
         "limites_mm": [
@@ -18375,14 +18491,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            326.866,
-            925.386,
-            305.5
+            310,
+            982,
+            451.5
           ],
           [
-            390.973,
-            1014.473,
-            393
+            371,
+            1069.5,
+            539
           ]
         ],
         "referencia": "01716"
@@ -18531,14 +18647,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            309.722,
-            163.902,
-            373.091
+            310.767,
+            163.727,
+            366.079
           ],
           [
-            418.986,
-            246.862,
-            450.49
+            418.989,
+            246.703,
+            450.5
           ]
         ],
         "referencia": "01716"
@@ -26076,84 +26192,84 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            316.921,
-            539.5,
-            709.25
+            303.958,
+            545,
+            708.01
           ],
           [
-            390.968,
-            627,
-            802.468
+            370.998,
+            632.5,
+            798.498
           ]
         ],
         "referencia": "01716"
       }
     },
-    "salt-tek-pvc-50-valvula-a-celula": {
+    "salt-tek-pvc-50-ida": {
       "comparaciones": {
         "salttek": {
           "estado": "nuevo"
         }
       },
       "salttek": {
-        "nombre": "Salt-TEK · PVC Ø50 · válvula a célula",
+        "nombre": "Salt-TEK · PVC Ø50 · ida",
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            335.5,
-            959.182,
-            512.1
+            315.5,
+            671,
+            457.182
           ],
           [
-            385.5,
-            1008.818,
-            574
+            365.5,
+            861.49,
+            506.818
           ]
         ]
       }
     },
-    "retorno-piscina-flexible-50-de-t-inferior-a-codo-salt-tek": {
+    "salt-tek-pvc-50-a-codo": {
       "comparaciones": {
         "salttek": {
           "estado": "nuevo"
         }
       },
       "salttek": {
-        "nombre": "Retorno piscina · flexible Ø50 de T inferior a codo Salt-TEK",
+        "nombre": "Salt-TEK · PVC Ø50 · a codo",
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            289.732,
-            479,
-            310.646
+            315.5,
+            948.5,
+            457.182
           ],
           [
-            384.008,
-            959.436,
-            403.231
+            365.5,
+            1013,
+            506.818
           ]
         ]
       }
     },
-    "salt-tek-pvc-50-codo-a-valvula": {
+    "salt-tek-pvc-50-entrada-inferior": {
       "comparaciones": {
         "salttek": {
           "estado": "nuevo"
         }
       },
       "salttek": {
-        "nombre": "Salt-TEK · PVC Ø50 · codo a válvula",
+        "nombre": "Salt-TEK · PVC Ø50 · entrada inferior",
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            335.5,
-            959.182,
-            362
+            315.5,
+            1014.182,
+            508
           ],
           [
-            385.5,
-            1008.818,
-            424.9
+            365.5,
+            1063.818,
+            569.9
           ]
         ]
       }
@@ -26169,14 +26285,37 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            335.5,
-            749.6,
-            747.182
+            315.5,
+            932.5,
+            743.182
           ],
           [
-            385.5,
-            935,
-            796.818
+            365.5,
+            995.5,
+            792.818
+          ]
+        ]
+      }
+    },
+    "salt-tek-pvc-50-hacia-bajante": {
+      "comparaciones": {
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "salttek": {
+        "nombre": "Salt-TEK · PVC Ø50 · hacia bajante",
+        "sistema": "hidraulica",
+        "limites_mm": [
+          [
+            315.5,
+            706.5,
+            743.182
+          ],
+          [
+            365.5,
+            845.5,
+            792.818
           ]
         ]
       }
@@ -26192,14 +26331,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            308.337,
-            545,
-            655.099
+            304.17,
+            550.5,
+            659.135
           ],
           [
-            378.163,
-            595,
-            752.901
+            362.33,
+            600.5,
+            744.865
           ]
         ]
       }
@@ -26216,12 +26355,12 @@
         "limites_mm": [
           [
             301,
-            479,
+            478.5,
             611.182
           ],
           [
             351,
-            544,
+            549.5,
             660.818
           ]
         ]
@@ -26238,38 +26377,107 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            295.532,
-            513,
-            605.532
+            295.502,
+            518.5,
+            605.502
           ],
           [
-            369.579,
-            600.5,
-            698.75
+            362.542,
+            606,
+            695.99
           ]
         ],
         "referencia": "01716"
       }
     },
-    "salt-tek-pvc-50-valvula-a-codo-superior": {
+    "racor-desmontable-superior-50-manguito-fijo": {
       "comparaciones": {
         "salttek": {
           "estado": "nuevo"
         }
       },
       "salttek": {
-        "nombre": "Salt-TEK · PVC Ø50 · válvula a codo superior",
+        "nombre": "Racor desmontable superior Ø50 · manguito fijo",
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            335.5,
-            596,
-            747.182
+            305.5,
+            629,
+            733
           ],
           [
-            385.5,
-            662.4,
-            796.818
+            375.5,
+            673,
+            803
+          ]
+        ]
+      }
+    },
+    "racor-desmontable-superior-50-manguito-movil": {
+      "comparaciones": {
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "salttek": {
+        "nombre": "Racor desmontable superior Ø50 · manguito móvil",
+        "sistema": "hidraulica",
+        "limites_mm": [
+          [
+            305.5,
+            673,
+            733
+          ],
+          [
+            375.5,
+            717,
+            803
+          ]
+        ]
+      }
+    },
+    "racor-desmontable-superior-50-tuerca-estriada": {
+      "comparaciones": {
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "salttek": {
+        "nombre": "Racor desmontable superior Ø50 · tuerca estriada",
+        "sistema": "hidraulica",
+        "limites_mm": [
+          [
+            300.087,
+            656,
+            727.587
+          ],
+          [
+            380.913,
+            690,
+            808.413
+          ]
+        ]
+      }
+    },
+    "salt-tek-pvc-50-racor-a-codo-superior": {
+      "comparaciones": {
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "salttek": {
+        "nombre": "Salt-TEK · PVC Ø50 · racor a codo superior",
+        "sistema": "hidraulica",
+        "limites_mm": [
+          [
+            315.5,
+            601.5,
+            743.182
+          ],
+          [
+            365.5,
+            650.5,
+            792.818
           ]
         ]
       }
@@ -26285,14 +26493,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            320.5,
-            662.5,
-            732
+            300.5,
+            845.5,
+            728
           ],
           [
-            400.5,
-            749.5,
-            812
+            380.5,
+            932.5,
+            808
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26309,14 +26517,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            323.5,
-            631.5,
-            735
+            303.5,
+            814.5,
+            731
           ],
           [
-            397.5,
-            662.5,
-            809
+            377.5,
+            845.5,
+            805
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26333,14 +26541,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            312.5,
-            647,
-            724
+            292.5,
+            830,
+            720
           ],
           [
-            408.5,
-            683,
-            820
+            388.5,
+            866,
+            816
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26357,14 +26565,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            323.5,
-            749.5,
-            735
+            303.5,
+            932.5,
+            731
           ],
           [
-            397.5,
-            780.5,
-            809
+            377.5,
+            963.5,
+            805
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26381,14 +26589,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            312.5,
-            729,
-            724
+            292.5,
+            912,
+            720
           ],
           [
-            408.5,
-            765,
-            820
+            388.5,
+            948,
+            816
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26405,14 +26613,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            338.5,
-            684,
-            718
+            318.5,
+            867,
+            714
           ],
           [
-            382.5,
-            728,
-            738
+            362.5,
+            911,
+            734
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26429,14 +26637,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            340.5,
-            686,
-            700
+            320.5,
+            869,
+            696
           ],
           [
-            380.5,
-            726,
-            720
+            360.5,
+            909,
+            716
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26453,14 +26661,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            304.5,
-            690,
-            699
+            284.5,
+            873,
+            695
           ],
           [
-            416.5,
-            722,
-            713
+            396.5,
+            905,
+            709
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26477,14 +26685,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            354.5,
-            700,
-            698
+            334.5,
+            883,
+            694
           ],
           [
-            366.5,
-            712,
-            699.2
+            346.5,
+            895,
+            695.2
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26501,14 +26709,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            412.5,
-            964,
-            448.5
+            320.5,
+            885,
+            534
           ],
           [
-            432.5,
-            1004,
-            488.5
+            360.5,
+            925,
+            554
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26525,14 +26733,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            394.5,
-            962,
-            446.5
+            318.5,
+            883,
+            516
           ],
           [
-            414.5,
-            1006,
-            490.5
+            362.5,
+            927,
+            536
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26549,14 +26757,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            320.5,
-            944,
-            425
+            300.5,
+            861.5,
+            442
           ],
           [
-            400.5,
-            1024,
-            512
+            380.5,
+            948.5,
+            522
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26573,14 +26781,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            433.3,
-            978,
-            462.5
+            334.5,
+            899,
+            554.8
           ],
           [
-            434.5,
-            990,
-            474.5
+            346.5,
+            911,
+            556
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26597,14 +26805,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            419.5,
-            928,
-            452.5
+            284.5,
+            889,
+            541
           ],
           [
-            433.5,
-            1040,
-            484.5
+            396.5,
+            921,
+            555
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26621,14 +26829,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            323.5,
-            947,
-            512
+            303.5,
+            948.5,
+            445
           ],
           [
-            397.5,
-            1021,
-            543
+            377.5,
+            979.5,
+            519
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26645,14 +26853,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            323.5,
-            947,
-            394
+            303.5,
+            830.5,
+            445
           ],
           [
-            397.5,
-            1021,
-            425
+            377.5,
+            861.5,
+            519
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26669,14 +26877,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            312.5,
-            936,
-            491.5
+            292.5,
+            928,
+            434
           ],
           [
-            408.5,
-            1032,
-            527.5
+            388.5,
+            964,
+            530
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26693,14 +26901,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            312.5,
-            936,
-            409.5
+            292.5,
+            846,
+            434
           ],
           [
-            408.5,
-            1032,
-            445.5
+            388.5,
+            882,
+            530
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26717,14 +26925,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            257.534,
-            433,
-            480.236
+            264.813,
+            427,
+            474.37
           ],
           [
-            278.491,
-            473,
-            520.497
+            287.581,
+            467,
+            515.035
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26741,14 +26949,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            275.556,
-            431,
-            478.925
+            282.831,
+            425,
+            474.403
           ],
           [
-            296.663,
-            475,
-            523.214
+            306.039,
+            469,
+            519.141
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26765,14 +26973,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            289.48,
-            413,
-            457.733
+            296.57,
+            407,
+            453.867
           ],
           [
-            370.52,
-            493,
-            546.767
+            379.43,
+            487,
+            546.633
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26789,14 +26997,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            255.864,
-            447,
-            494.051
+            263.789,
+            441,
+            487.787
           ],
           [
-            257.402,
-            459,
-            506.061
+            265.981,
+            453,
+            499.786
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26813,14 +27021,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            256.626,
-            397,
-            484.147
+            264.086,
+            391,
+            478.096
           ],
           [
-            271.433,
-            509,
-            516.407
+            280.427,
+            503,
+            510.781
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26837,14 +27045,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            291.532,
-            416,
-            544.635
+            296.771,
+            410,
+            540.353
           ],
           [
-            365.673,
-            490,
-            577.588
+            370.996,
+            484,
+            577.028
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26861,14 +27069,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            294.327,
-            416,
-            426.912
+            305.004,
+            410,
+            423.472
           ],
           [
-            368.468,
-            490,
-            459.865
+            379.229,
+            484,
+            460.147
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26885,14 +27093,14 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            280.387,
-            405,
-            523.994
+            285.373,
+            399,
+            519.492
           ],
           [
-            377.161,
-            501,
-            562.409
+            383.406,
+            495,
+            562.513
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
@@ -26909,86 +27117,17 @@
         "sistema": "valvulas",
         "limites_mm": [
           [
-            282.839,
-            405,
-            442.091
+            292.594,
+            399,
+            437.987
           ],
           [
-            379.613,
-            501,
-            480.506
+            390.627,
+            495,
+            481.008
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"
-      }
-    },
-    "montaje-cepex-t-inferior-a-t-superior": {
-      "comparaciones": {
-        "salttek": {
-          "estado": "nuevo"
-        }
-      },
-      "salttek": {
-        "nombre": "Montaje Cepex · T inferior a T superior",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            354.758,
-            420.972,
-            486.129
-          ],
-          [
-            367.897,
-            437.816,
-            520.225
-          ]
-        ]
-      }
-    },
-    "montaje-cepex-hacia-la-celula": {
-      "comparaciones": {
-        "salttek": {
-          "estado": "nuevo"
-        }
-      },
-      "salttek": {
-        "nombre": "Montaje Cepex · Hacia la célula",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            364.338,
-            943.094,
-            451.5
-          ],
-          [
-            383.607,
-            951.251,
-            485.5
-          ]
-        ]
-      }
-    },
-    "montaje-cepex-hacia-el-codo": {
-      "comparaciones": {
-        "salttek": {
-          "estado": "nuevo"
-        }
-      },
-      "salttek": {
-        "nombre": "Montaje Cepex · Hacia el codo",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            364.338,
-            689,
-            804.749
-          ],
-          [
-            383.607,
-            723,
-            812.907
-          ]
-        ]
       }
     },
     "flujo-salt-tek-salida-lateral": {
@@ -27002,14 +27141,14 @@
         "sistema": "flujo",
         "limites_mm": [
           [
-            354.515,
-            830.28,
-            800
+            334.515,
+            756.53,
+            796
           ],
           [
-            366.485,
-            854.22,
-            800
+            346.485,
+            780.47,
+            796
           ]
         ]
       }
@@ -27025,14 +27164,14 @@
         "sistema": "flujo",
         "limites_mm": [
           [
-            394,
-            977.595,
-            546.19
+            374,
+            1032.595,
+            542.19
           ],
           [
-            394,
-            990.405,
-            571.81
+            374,
+            1045.405,
+            567.81
           ]
         ]
       }
@@ -27048,14 +27187,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            311.729,
-            935.23,
-            574.163
+            291.729,
+            990.23,
+            570.163
           ],
           [
-            409.271,
-            1032.771,
-            814
+            389.271,
+            1087.771,
+            810
           ]
         ]
       }
@@ -27071,14 +27210,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            330.5,
-            954,
-            544
+            310.5,
+            1009,
+            540
           ],
           [
-            390.5,
-            1014,
-            581
+            370.5,
+            1069,
+            577
           ]
         ]
       }
@@ -27094,14 +27233,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            329.592,
-            904,
-            741.092
+            309.592,
+            964.5,
+            737.092
           ],
           [
-            391.408,
-            944,
-            802.908
+            371.408,
+            1004.5,
+            798.908
           ]
         ]
       }
@@ -27117,14 +27256,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            308.5,
-            932,
-            805
+            288.5,
+            987,
+            792
           ],
           [
-            412.5,
-            1036,
-            812
+            392.5,
+            1091,
+            799
           ]
         ]
       }
@@ -27140,14 +27279,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            299.5,
-            923,
-            810
+            279.5,
+            978,
+            797
           ],
           [
-            421.5,
-            1045,
-            859
+            401.5,
+            1100,
+            846
           ]
         ]
       }
@@ -27163,14 +27302,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            417,
-            977.5,
-            810
+            397,
+            1032.5,
+            797
           ],
           [
-            426,
-            990.5,
-            858
+            406,
+            1045.5,
+            845
           ]
         ]
       }
@@ -27186,14 +27325,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            407.279,
-            1007.719,
-            810
+            387.279,
+            1062.719,
+            797
           ],
           [
-            419.377,
-            1021.281,
-            858
+            399.377,
+            1076.281,
+            845
           ]
         ]
       }
@@ -27209,14 +27348,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            384.219,
-            1030.779,
-            810
+            364.219,
+            1085.778,
+            797
           ],
           [
-            397.781,
-            1042.877,
-            858
+            377.781,
+            1097.877,
+            845
           ]
         ]
       }
@@ -27232,14 +27371,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            354,
-            1040.5,
-            810
+            334,
+            1095.5,
+            797
           ],
           [
-            367,
-            1049.5,
-            858
+            347,
+            1104.5,
+            845
           ]
         ]
       }
@@ -27255,14 +27394,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            323.219,
-            1030.779,
-            810
+            303.219,
+            1085.778,
+            797
           ],
           [
-            336.781,
-            1042.877,
-            858
+            316.781,
+            1097.877,
+            845
           ]
         ]
       }
@@ -27278,14 +27417,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            301.623,
-            1007.719,
-            810
+            281.623,
+            1062.719,
+            797
           ],
           [
-            313.721,
-            1021.281,
-            858
+            293.721,
+            1076.281,
+            845
           ]
         ]
       }
@@ -27301,14 +27440,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            295,
-            977.5,
-            810
+            275,
+            1032.5,
+            797
           ],
           [
-            304,
-            990.5,
-            858
+            284,
+            1045.5,
+            845
           ]
         ]
       }
@@ -27324,14 +27463,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            301.623,
-            946.719,
-            810
+            281.623,
+            1001.719,
+            797
           ],
           [
-            313.721,
-            960.281,
-            858
+            293.721,
+            1015.281,
+            845
           ]
         ]
       }
@@ -27347,14 +27486,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            323.219,
-            925.123,
-            810
+            303.219,
+            980.123,
+            797
           ],
           [
-            336.781,
-            937.222,
-            858
+            316.781,
+            992.222,
+            845
           ]
         ]
       }
@@ -27370,14 +27509,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            354,
-            918.5,
-            810
+            334,
+            973.5,
+            797
           ],
           [
-            367,
-            927.5,
-            858
+            347,
+            982.5,
+            845
           ]
         ]
       }
@@ -27393,14 +27532,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            384.219,
-            925.123,
-            810
+            364.219,
+            980.123,
+            797
           ],
           [
-            397.781,
-            937.222,
-            858
+            377.781,
+            992.222,
+            845
           ]
         ]
       }
@@ -27416,14 +27555,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            407.279,
-            946.719,
-            810
+            387.279,
+            1001.719,
+            797
           ],
           [
-            419.377,
-            960.281,
-            858
+            399.377,
+            1015.281,
+            845
           ]
         ]
       }
@@ -27439,14 +27578,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            313.5,
-            937,
-            837
+            293.5,
+            992,
+            824
           ],
           [
-            407.5,
-            1031,
-            883
+            387.5,
+            1086,
+            870
           ]
         ]
       }
@@ -27462,14 +27601,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            331.6,
-            953.5,
-            653.5
+            311.6,
+            1008.5,
+            649.5
           ],
           [
-            333.4,
-            1014.5,
-            816.5
+            313.4,
+            1069.5,
+            812.5
           ]
         ]
       }
@@ -27485,14 +27624,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            338.6,
-            953.5,
-            653.5
+            318.6,
+            1008.5,
+            649.5
           ],
           [
-            340.4,
-            1014.5,
-            816.5
+            320.4,
+            1069.5,
+            812.5
           ]
         ]
       }
@@ -27508,14 +27647,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            345.6,
-            953.5,
-            653.5
+            325.6,
+            1008.5,
+            649.5
           ],
           [
-            347.4,
-            1014.5,
-            816.5
+            327.4,
+            1069.5,
+            812.5
           ]
         ]
       }
@@ -27531,14 +27670,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            352.6,
-            953.5,
-            653.5
+            332.6,
+            1008.5,
+            649.5
           ],
           [
-            354.4,
-            1014.5,
-            816.5
+            334.4,
+            1069.5,
+            812.5
           ]
         ]
       }
@@ -27554,14 +27693,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            359.6,
-            953.5,
-            653.5
+            339.6,
+            1008.5,
+            649.5
           ],
           [
-            361.4,
-            1014.5,
-            816.5
+            341.4,
+            1069.5,
+            812.5
           ]
         ]
       }
@@ -27577,14 +27716,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            366.6,
-            953.5,
-            653.5
+            346.6,
+            1008.5,
+            649.5
           ],
           [
-            368.4,
-            1014.5,
-            816.5
+            348.4,
+            1069.5,
+            812.5
           ]
         ]
       }
@@ -27600,14 +27739,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            373.6,
-            953.5,
-            653.5
+            353.6,
+            1008.5,
+            649.5
           ],
           [
-            375.4,
-            1014.5,
-            816.5
+            355.4,
+            1069.5,
+            812.5
           ]
         ]
       }
@@ -27623,14 +27762,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            380.6,
-            953.5,
-            653.5
+            360.6,
+            1008.5,
+            649.5
           ],
           [
-            382.4,
-            1014.5,
-            816.5
+            362.4,
+            1069.5,
+            812.5
           ]
         ]
       }
@@ -27646,14 +27785,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            387.6,
-            953.5,
-            653.5
+            367.6,
+            1008.5,
+            649.5
           ],
           [
-            389.4,
-            1014.5,
-            816.5
+            369.4,
+            1069.5,
+            812.5
           ]
         ]
       }
@@ -27669,14 +27808,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            328,
-            951,
-            665
+            308,
+            1006,
+            661
           ],
           [
-            393,
-            1017,
-            673
+            373,
+            1072,
+            669
           ]
         ]
       }
@@ -27692,14 +27831,14 @@
         "sistema": "electrolisis",
         "limites_mm": [
           [
-            328,
-            951,
-            790
+            308,
+            1006,
+            786
           ],
           [
-            393,
-            1017,
-            798
+            373,
+            1072,
+            794
           ]
         ]
       }
