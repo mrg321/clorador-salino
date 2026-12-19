@@ -5,13 +5,22 @@ try {
     foreach ($folder in 'documentacion/mediciones','docs/modelos','docs/datos','docs/lib/draco') {
         New-Item -ItemType Directory -Force $folder | Out-Null
     }
-    foreach ($v in 'AS_IS2','TO_BE7','TO_BE9_SaltTek') {
+    $sources=@('AS_IS2','TO_BE7','TO_BE9_SaltTek')
+    if (Test-Path 'blender/TO_BE7_muse.blend') { $sources[1]='TO_BE7_muse' }
+    foreach ($v in $sources) {
         if (!(Test-Path "blender/$v.blend")) {throw "Falta blender/$v.blend"}
         foreach ($script in 'exportar_modelos','validar_modelos') {
             $log="documentacion/$v-$script.log"
             Write-Host "$script $v"
-            & $Blender -b --factory-startup --disable-autoexec "blender/$v.blend" --python-exit-code 1 -P "scripts/$script.py" *> $log
-            if ($LASTEXITCODE) {Get-Content $log -Tail 18; throw "Consulta $log"}
+            $preference=$ErrorActionPreference
+            try {
+                $ErrorActionPreference='Continue'
+                & $Blender -b --factory-startup --disable-autoexec "blender/$v.blend" --python-exit-code 1 -P "scripts/$script.py" *> $log
+                $exitCode=$LASTEXITCODE
+            } finally {
+                $ErrorActionPreference=$preference
+            }
+            if ($exitCode) {Get-Content $log -Tail 18; throw "Consulta $log"}
         }
     }
     & $Blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P scripts/comparar_modelos.py *> documentacion/comparar.log

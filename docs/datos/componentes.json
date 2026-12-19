@@ -11,9 +11,9 @@
     },
     "to-be": {
       "archivo": "modelos/to-be.glb",
-      "bytes": 4632352,
-      "piezas": 569,
-      "materiales": 44,
+      "bytes": 5853692,
+      "piezas": 575,
+      "materiales": 56,
       "transparentes": 6,
       "errorMaximoMm": 0.006683349609375
     },
@@ -29,7 +29,7 @@
   "totales": {
     "to-be": {
       "conservado": 291,
-      "nuevo": 265,
+      "nuevo": 271,
       "modificado": 13,
       "retirado": 3
     },
@@ -16906,14 +16906,14 @@
         "sistema": "flujo",
         "limites_mm": [
           [
-            312.5,
-            697,
-            471.5
+            330.5,
+            707,
+            547.5
           ],
           [
-            312.5,
-            739,
-            492.5
+            351.5,
+            749,
+            547.5
           ]
         ]
       },
@@ -17956,12 +17956,12 @@
           [
             315.5,
             515,
-            388.415
+            389.17
           ],
           [
-            372.642,
+            372.691,
             615,
-            506.818
+            546.818
           ]
         ]
       },
@@ -17998,12 +17998,12 @@
           [
             301,
             254,
-            547.135
+            554.444
           ],
           [
-            421.588,
+            428.906,
             421,
-            630.818
+            660.818
           ]
         ]
       },
@@ -18035,14 +18035,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            301,
-            887,
-            504.942
+            304.386,
+            941,
+            544.824
           ],
           [
-            362.13,
+            361.614,
             991,
-            630.818
+            613.176
           ]
         ]
       }
@@ -18060,12 +18060,12 @@
           [
             301,
             473,
-            581.182
+            611.182
           ],
           [
             351,
             525,
-            630.818
+            660.818
           ]
         ]
       }
@@ -18084,14 +18084,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            303.875,
+            303.579,
             422,
-            387.918
+            388.207
           ],
           [
-            372.125,
+            372.421,
             472,
-            582.582
+            612.293
           ]
         ]
       },
@@ -18123,14 +18123,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            315.5,
+            316,
             671,
-            457.182
+            497.182
           ],
           [
-            365.5,
+            366,
             940,
-            506.818
+            546.818
           ]
         ]
       }
@@ -18147,13 +18147,13 @@
         "limites_mm": [
           [
             301,
-            614,
-            581.182
+            626,
+            611.182
           ],
           [
             351,
-            798,
-            630.818
+            938,
+            660.818
           ]
         ]
       }
@@ -18174,12 +18174,12 @@
           [
             305.5,
             599,
-            447
+            487
           ],
           [
             375.5,
             643,
-            517
+            557
           ]
         ]
       },
@@ -18216,12 +18216,12 @@
           [
             305.5,
             643,
-            447
+            487
           ],
           [
             375.5,
             687,
-            517
+            557
           ]
         ]
       },
@@ -18258,12 +18258,12 @@
           [
             300.087,
             626,
-            441.587
+            481.587
           ],
           [
             380.913,
             660,
-            522.413
+            562.413
           ]
         ]
       },
@@ -18342,14 +18342,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            294.516,
+            294.529,
             390,
-            546.164
+            576.448
           ],
           [
-            362.982,
+            362.396,
             504,
-            637.484
+            667.471
           ]
         ],
         "referencia": "01784"
@@ -18432,12 +18432,12 @@
           [
             310.005,
             509.5,
-            422.727
+            462.727
           ],
           [
             375.494,
             597,
-            512.495
+            552.495
           ]
         ],
         "referencia": "01716"
@@ -18476,12 +18476,12 @@
           [
             303.586,
             909,
-            451.505
+            491.505
           ],
           [
             370.995,
             996.5,
-            542.157
+            582.157
           ]
         ],
         "referencia": "01716"
@@ -18517,12 +18517,12 @@
           [
             295.505,
             909,
-            545.843
+            575.843
           ],
           [
             362.914,
             996.5,
-            636.495
+            666.495
           ]
         ],
         "referencia": "01716"
@@ -18542,14 +18542,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            295.5,
+            295.504,
             248.5,
-            555.87
+            578.506
           ],
           [
-            390.354,
+            390.233,
             336,
-            636.5
+            666.496
           ]
         ],
         "referencia": "01716"
@@ -18586,14 +18586,14 @@
         "sistema": "hidraulica",
         "limites_mm": [
           [
-            372.225,
+            372.62,
             212,
-            534.4
+            534.403
           ],
           [
-            461.6,
+            461.597,
             308,
-            608.746
+            616.26
           ]
         ],
         "referencia": "721 100 310"
@@ -18660,487 +18660,832 @@
         "referencia": "01716"
       }
     },
-    "retorno-salino-valvula-de-entrada-al-portaelectrodos-cuerpo": {
+    "cepex-36505-bypass-vertical-buje": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bypass vertical · Buje",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            264.813,
+            427,
+            474.37
+          ],
+          [
+            287.581,
+            467,
+            515.035
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      },
+      "salttek": {
+        "nombre": "Cepex 36505 · Bypass vertical · Buje",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            264.813,
+            427,
+            474.37
+          ],
+          [
+            287.581,
+            467,
+            515.035
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bypass-vertical-cuello": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bypass vertical · Cuello",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            282.831,
+            425,
+            474.403
+          ],
+          [
+            306.039,
+            469,
+            519.141
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      },
+      "salttek": {
+        "nombre": "Cepex 36505 · Bypass vertical · Cuello",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            282.831,
+            425,
+            474.403
+          ],
+          [
+            306.039,
+            469,
+            519.141
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bypass-vertical-cuerpo": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bypass vertical · Cuerpo",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            296.57,
+            407,
+            453.867
+          ],
+          [
+            379.43,
+            487,
+            546.633
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      },
+      "salttek": {
+        "nombre": "Cepex 36505 · Bypass vertical · Cuerpo",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            296.57,
+            407,
+            453.867
+          ],
+          [
+            379.43,
+            487,
+            546.633
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bypass-vertical-distintivo-azul": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bypass vertical · Distintivo azul",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            263.789,
+            441,
+            487.787
+          ],
+          [
+            265.981,
+            453,
+            499.786
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      },
+      "salttek": {
+        "nombre": "Cepex 36505 · Bypass vertical · Distintivo azul",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            263.789,
+            441,
+            487.787
+          ],
+          [
+            265.981,
+            453,
+            499.786
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bypass-vertical-maneta-transversal": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bypass vertical · Maneta transversal",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            264.086,
+            391,
+            478.096
+          ],
+          [
+            280.427,
+            503,
+            510.781
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      },
+      "salttek": {
+        "nombre": "Cepex 36505 · Bypass vertical · Maneta transversal",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            264.086,
+            391,
+            478.096
+          ],
+          [
+            280.427,
+            503,
+            510.781
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bypass-vertical-manguito-inferior": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bypass vertical · Manguito inferior",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            305.004,
+            410,
+            423.472
+          ],
+          [
+            379.229,
+            484,
+            460.147
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      },
+      "salttek": {
+        "nombre": "Cepex 36505 · Bypass vertical · Manguito inferior",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            305.004,
+            410,
+            423.472
+          ],
+          [
+            379.229,
+            484,
+            460.147
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bypass-vertical-manguito-superior": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bypass vertical · Manguito superior",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            296.771,
+            410,
+            540.353
+          ],
+          [
+            370.996,
+            484,
+            577.028
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      },
+      "salttek": {
+        "nombre": "Cepex 36505 · Bypass vertical · Manguito superior",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            296.771,
+            410,
+            540.353
+          ],
+          [
+            370.996,
+            484,
+            577.028
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bypass-vertical-tuerca-celula": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bypass vertical · Tuerca célula",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            285.373,
+            399,
+            519.492
+          ],
+          [
+            383.406,
+            495,
+            562.513
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      },
+      "salttek": {
+        "nombre": "Cepex 36505 · Bypass vertical · Tuerca célula",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            285.373,
+            399,
+            519.492
+          ],
+          [
+            383.406,
+            495,
+            562.513
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bypass-vertical-tuerca-retorno": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        },
+        "salttek": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bypass vertical · Tuerca retorno",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            292.594,
+            399,
+            437.987
+          ],
+          [
+            390.627,
+            495,
+            481.008
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      },
+      "salttek": {
+        "nombre": "Cepex 36505 · Bypass vertical · Tuerca retorno",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            292.594,
+            399,
+            437.987
+          ],
+          [
+            390.627,
+            495,
+            481.008
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bajante-al-retorno-buje": {
       "comparaciones": {
         "to-be": {
           "estado": "nuevo"
         }
       },
       "to-be": {
-        "nombre": "Retorno salino · válvula de entrada al portaelectrodos · cuerpo",
+        "nombre": "Cepex 36505 · Bajante al retorno · Buje",
         "sistema": "valvulas",
         "limites_mm": [
           [
-            291,
-            811,
-            571
+            306,
+            550,
+            688
+          ],
+          [
+            346,
+            590,
+            708
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bajante-al-retorno-cuello": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bajante al retorno · Cuello",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            304,
+            548,
+            670
+          ],
+          [
+            348,
+            592,
+            690
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bajante-al-retorno-cuerpo": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bajante al retorno · Cuerpo",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            286,
+            526.5,
+            596
+          ],
+          [
+            366,
+            613.5,
+            676
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bajante-al-retorno-distintivo-azul": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bajante al retorno · Distintivo azul",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            320,
+            564,
+            708.8
+          ],
+          [
+            332,
+            576,
+            710
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bajante-al-retorno-maneta-transversal": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bajante al retorno · Maneta transversal",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            270,
+            554,
+            695
+          ],
+          [
+            382,
+            586,
+            709
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bajante-al-retorno-manguito-celula": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bajante al retorno · Manguito célula",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            289,
+            613.5,
+            599
+          ],
+          [
+            363,
+            644.5,
+            673
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bajante-al-retorno-manguito-retorno": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bajante al retorno · Manguito retorno",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            289,
+            495.5,
+            599
+          ],
+          [
+            363,
+            526.5,
+            673
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bajante-al-retorno-tuerca-celula": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bajante al retorno · Tuerca célula",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            278,
+            593,
+            588
+          ],
+          [
+            374,
+            629,
+            684
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-bajante-al-retorno-tuerca-retorno": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Bajante al retorno · Tuerca retorno",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            278,
+            511,
+            588
+          ],
+          [
+            374,
+            547,
+            684
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-ida-inferior-buje": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Ida inferior · Buje",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            321,
+            823,
+            574
           ],
           [
             361,
-            873,
-            641
+            863,
+            594
           ]
-        ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
       }
     },
-    "retorno-salino-valvula-de-entrada-al-portaelectrodos-eje": {
+    "cepex-36505-ida-inferior-cuello": {
       "comparaciones": {
         "to-be": {
           "estado": "nuevo"
         }
       },
       "to-be": {
-        "nombre": "Retorno salino · válvula de entrada al portaelectrodos · eje",
+        "nombre": "Cepex 36505 · Ida inferior · Cuello",
         "sistema": "valvulas",
         "limites_mm": [
           [
-            311,
+            319,
+            821,
+            556
+          ],
+          [
+            363,
+            865,
+            576
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-ida-inferior-cuerpo": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Ida inferior · Cuerpo",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            301,
+            799.5,
+            482
+          ],
+          [
+            381,
+            886.5,
+            562
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-ida-inferior-distintivo-azul": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Ida inferior · Distintivo azul",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            335,
+            837,
+            594.8
+          ],
+          [
+            347,
+            849,
+            596
+          ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
+      }
+    },
+    "cepex-36505-ida-inferior-maneta-transversal": {
+      "comparaciones": {
+        "to-be": {
+          "estado": "nuevo"
+        }
+      },
+      "to-be": {
+        "nombre": "Cepex 36505 · Ida inferior · Maneta transversal",
+        "sistema": "valvulas",
+        "limites_mm": [
+          [
+            285,
             827,
-            638
+            581
           ],
           [
-            341,
-            857,
-            663
+            397,
+            859,
+            595
           ]
-        ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
       }
     },
-    "retorno-salino-valvula-de-entrada-al-portaelectrodos-maneta": {
+    "cepex-36505-ida-inferior-manguito-codo": {
       "comparaciones": {
         "to-be": {
           "estado": "nuevo"
         }
       },
       "to-be": {
-        "nombre": "Retorno salino · válvula de entrada al portaelectrodos · maneta",
+        "nombre": "Cepex 36505 · Ida inferior · Manguito codo",
         "sistema": "valvulas",
         "limites_mm": [
           [
-            284,
-            827,
-            660
+            304,
+            886.5,
+            485
           ],
           [
-            368,
-            857,
-            670
+            378,
+            917.5,
+            559
           ]
-        ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
       }
     },
-    "retorno-salino-valvula-de-entrada-al-portaelectrodos-tuerca-inferior": {
+    "cepex-36505-ida-inferior-manguito-bypass": {
       "comparaciones": {
         "to-be": {
           "estado": "nuevo"
         }
       },
       "to-be": {
-        "nombre": "Retorno salino · válvula de entrada al portaelectrodos · tuerca inferior",
+        "nombre": "Cepex 36505 · Ida inferior · Manguito bypass",
         "sistema": "valvulas",
         "limites_mm": [
           [
-            284.807,
-            867,
-            564.807
+            304,
+            768.5,
+            485
           ],
           [
-            367.193,
-            885,
-            647.193
+            378,
+            799.5,
+            559
           ]
-        ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
       }
     },
-    "retorno-salino-valvula-de-entrada-al-portaelectrodos-manguito-inferior": {
+    "cepex-36505-ida-inferior-tuerca-codo": {
       "comparaciones": {
         "to-be": {
           "estado": "nuevo"
         }
       },
       "to-be": {
-        "nombre": "Retorno salino · válvula de entrada al portaelectrodos · manguito inferior",
+        "nombre": "Cepex 36505 · Ida inferior · Tuerca codo",
         "sistema": "valvulas",
         "limites_mm": [
           [
-            295,
-            882,
-            575
+            293,
+            866,
+            474
           ],
           [
-            357,
-            896,
-            637
+            389,
+            902,
+            570
           ]
-        ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
       }
     },
-    "retorno-salino-valvula-de-entrada-al-portaelectrodos-tuerca-superior": {
+    "cepex-36505-ida-inferior-tuerca-bypass": {
       "comparaciones": {
         "to-be": {
           "estado": "nuevo"
         }
       },
       "to-be": {
-        "nombre": "Retorno salino · válvula de entrada al portaelectrodos · tuerca superior",
+        "nombre": "Cepex 36505 · Ida inferior · Tuerca bypass",
         "sistema": "valvulas",
         "limites_mm": [
           [
-            284.807,
-            799,
-            564.807
+            293,
+            784,
+            474
           ],
           [
-            367.193,
-            817,
-            647.193
+            389,
+            820,
+            570
           ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-de-entrada-al-portaelectrodos-manguito-superior": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula de entrada al portaelectrodos · manguito superior",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            295,
-            788,
-            575
-          ],
-          [
-            357,
-            802,
-            637
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-bajante-al-retorno-cuerpo": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula bajante al retorno · cuerpo",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            291,
-            539,
-            571
-          ],
-          [
-            361,
-            601,
-            641
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-bajante-al-retorno-eje": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula bajante al retorno · eje",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            311,
-            555,
-            638
-          ],
-          [
-            341,
-            585,
-            663
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-bajante-al-retorno-maneta": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula bajante al retorno · maneta",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            284,
-            555,
-            660
-          ],
-          [
-            368,
-            585,
-            670
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-bajante-al-retorno-tuerca-inferior": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula bajante al retorno · tuerca inferior",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            284.807,
-            527,
-            564.808
-          ],
-          [
-            367.193,
-            545,
-            647.193
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-bajante-al-retorno-manguito-inferior": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula bajante al retorno · manguito inferior",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            295,
-            516,
-            575
-          ],
-          [
-            357,
-            530,
-            637
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-bajante-al-retorno-tuerca-superior": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula bajante al retorno · tuerca superior",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            284.807,
-            595,
-            564.808
-          ],
-          [
-            367.193,
-            613,
-            647.193
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-bajante-al-retorno-manguito-superior": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula bajante al retorno · manguito superior",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            295,
-            610,
-            575
-          ],
-          [
-            357,
-            624,
-            637
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-de-paso-del-enlace-vertical-cuerpo": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula de paso del enlace vertical · cuerpo",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            301.491,
-            412,
-            451.435
-          ],
-          [
-            374.51,
-            482,
-            519.065
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-de-paso-del-enlace-vertical-eje": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula de paso del enlace vertical · eje",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            280.093,
-            432,
-            465.478
-          ],
-          [
-            307.344,
-            462,
-            496.517
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-de-paso-del-enlace-vertical-maneta": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula de paso del enlace vertical · maneta",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            272.989,
-            405,
-            464.153
-          ],
-          [
-            285.59,
-            489,
-            494.678
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-de-paso-del-enlace-vertical-tuerca-inferior": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula de paso del enlace vertical · tuerca inferior",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            299.778,
-            405.808,
-            438.802
-          ],
-          [
-            382.947,
-            488.193,
-            464.032
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-de-paso-del-enlace-vertical-manguito-inferior": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula de paso del enlace vertical · manguito inferior",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            311.404,
-            416,
-            428.647
-          ],
-          [
-            373.892,
-            478,
-            448.314
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-de-paso-del-enlace-vertical-tuerca-superior": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula de paso del enlace vertical · tuerca superior",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            293.054,
-            405.808,
-            506.468
-          ],
-          [
-            376.222,
-            488.193,
-            531.698
-          ]
-        ]
-      }
-    },
-    "retorno-salino-valvula-de-paso-del-enlace-vertical-manguito-superior": {
-      "comparaciones": {
-        "to-be": {
-          "estado": "nuevo"
-        }
-      },
-      "to-be": {
-        "nombre": "Retorno salino · válvula de paso del enlace vertical · manguito superior",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            302.109,
-            416,
-            522.186
-          ],
-          [
-            364.596,
-            478,
-            541.853
-          ]
-        ]
+        ],
+        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
       }
     },
     "flujo-colector-de-aspiracion": {
@@ -19243,12 +19588,12 @@
           [
             364.824,
             270,
-            615.322
+            645.322
           ],
           [
             397.176,
             288,
-            628.678
+            658.678
           ]
         ]
       },
@@ -19497,13 +19842,13 @@
         "limites_mm": [
           [
             271,
-            651.25,
-            543.5
+            663.25,
+            573.5
           ],
           [
             381,
-            761.25,
-            649
+            773.25,
+            679
           ]
         ]
       }
@@ -19520,13 +19865,13 @@
         "limites_mm": [
           [
             289,
-            745.25,
-            569
+            757.25,
+            599
           ],
           [
             363,
-            787.5,
-            643
+            799.5,
+            673
           ]
         ]
       }
@@ -19543,13 +19888,13 @@
         "limites_mm": [
           [
             289,
-            625,
-            569
+            637,
+            599
           ],
           [
             363,
-            667.25,
-            643
+            679.25,
+            673
           ]
         ]
       }
@@ -19566,13 +19911,13 @@
         "limites_mm": [
           [
             263.5,
-            643.75,
-            629
+            655.75,
+            659
           ],
           [
             388.5,
-            768.75,
-            657
+            780.75,
+            687
           ]
         ]
       }
@@ -19589,13 +19934,13 @@
         "limites_mm": [
           [
             283,
-            663.25,
-            651
+            675.25,
+            681
           ],
           [
             369,
-            749.25,
-            760
+            761.25,
+            790
           ]
         ]
       }
@@ -19612,13 +19957,13 @@
         "limites_mm": [
           [
             282,
-            662.25,
-            739
+            674.25,
+            769
           ],
           [
             370,
-            750.25,
-            815.5
+            762.25,
+            845.5
           ]
         ]
       }
@@ -19635,13 +19980,13 @@
         "limites_mm": [
           [
             301.25,
-            678.75,
-            653.5
+            690.75,
+            683.5
           ],
           [
             302.75,
-            733.75,
-            746.5
+            745.75,
+            776.5
           ]
         ]
       }
@@ -19658,13 +20003,13 @@
         "limites_mm": [
           [
             309.25,
-            678.75,
-            653.5
+            690.75,
+            683.5
           ],
           [
             310.75,
-            733.75,
-            746.5
+            745.75,
+            776.5
           ]
         ]
       }
@@ -19681,13 +20026,13 @@
         "limites_mm": [
           [
             317.25,
-            678.75,
-            653.5
+            690.75,
+            683.5
           ],
           [
             318.75,
-            733.75,
-            746.5
+            745.75,
+            776.5
           ]
         ]
       }
@@ -19704,13 +20049,13 @@
         "limites_mm": [
           [
             325.25,
-            678.75,
-            653.5
+            690.75,
+            683.5
           ],
           [
             326.75,
-            733.75,
-            746.5
+            745.75,
+            776.5
           ]
         ]
       }
@@ -19727,13 +20072,13 @@
         "limites_mm": [
           [
             333.25,
-            678.75,
-            653.5
+            690.75,
+            683.5
           ],
           [
             334.75,
-            733.75,
-            746.5
+            745.75,
+            776.5
           ]
         ]
       }
@@ -19750,13 +20095,13 @@
         "limites_mm": [
           [
             341.25,
-            678.75,
-            653.5
+            690.75,
+            683.5
           ],
           [
             342.75,
-            733.75,
-            746.5
+            745.75,
+            776.5
           ]
         ]
       }
@@ -19773,13 +20118,13 @@
         "limites_mm": [
           [
             349.25,
-            678.75,
-            653.5
+            690.75,
+            683.5
           ],
           [
             350.75,
-            733.75,
-            746.5
+            745.75,
+            776.5
           ]
         ]
       }
@@ -20375,12 +20720,12 @@
           [
             294,
             337,
-            574
+            604
           ],
           [
             358,
             389,
-            638
+            668
           ]
         ],
         "referencia": "05141"
@@ -20419,12 +20764,12 @@
           [
             293,
             338.5,
-            573
+            603
           ],
           [
             359,
             343.5,
-            639
+            669
           ]
         ]
       },
@@ -20461,12 +20806,12 @@
           [
             274.5,
             352,
-            597.5
+            627.5
           ],
           [
             296.5,
             374,
-            614.5
+            644.5
           ]
         ]
       },
@@ -20503,12 +20848,12 @@
           [
             282.5,
             360,
-            592
+            622
           ],
           [
             288.5,
             366,
-            620
+            650
           ]
         ]
       },
@@ -20545,12 +20890,12 @@
           [
             280.304,
             357.173,
-            592.5
+            622.5
           ],
           [
             290.696,
             368.827,
-            597.5
+            627.5
           ]
         ]
       },
@@ -20587,12 +20932,12 @@
           [
             280.304,
             357.173,
-            614.5
+            644.5
           ],
           [
             290.696,
             368.827,
-            619.5
+            649.5
           ]
         ]
       },
@@ -20629,12 +20974,12 @@
           [
             293,
             382.5,
-            573
+            603
           ],
           [
             359,
             387.5,
-            639
+            669
           ]
         ]
       },
@@ -20671,12 +21016,12 @@
           [
             355.5,
             352,
-            597.5
+            627.5
           ],
           [
             377.5,
             374,
-            614.5
+            644.5
           ]
         ]
       },
@@ -20713,12 +21058,12 @@
           [
             363.5,
             360,
-            592
+            622
           ],
           [
             369.5,
             366,
-            620
+            650
           ]
         ]
       },
@@ -20755,12 +21100,12 @@
           [
             361.304,
             357.173,
-            592.5
+            622.5
           ],
           [
             371.696,
             368.827,
-            597.5
+            627.5
           ]
         ]
       },
@@ -20797,12 +21142,12 @@
           [
             361.304,
             357.173,
-            614.5
+            644.5
           ],
           [
             371.696,
             368.827,
-            619.5
+            649.5
           ]
         ]
       },
@@ -20839,12 +21184,12 @@
           [
             310,
             347,
-            634
+            664
           ],
           [
             342,
             379,
-            657
+            687
           ]
         ]
       },
@@ -20881,12 +21226,12 @@
           [
             315.5,
             352.5,
-            654
+            684
           ],
           [
             336.5,
             373.5,
-            664
+            694
           ]
         ]
       },
@@ -20923,12 +21268,12 @@
           [
             313.01,
             348.173,
-            661
+            691
           ],
           [
             338.99,
             377.827,
-            671
+            701
           ]
         ]
       },
@@ -20965,12 +21310,12 @@
           [
             311,
             348,
-            670
+            700
           ],
           [
             341,
             378,
-            698
+            728
           ]
         ]
       },
@@ -21007,12 +21352,12 @@
           [
             314.742,
             350.173,
-            696
+            726
           ],
           [
             337.258,
             375.827,
-            706
+            736
           ]
         ]
       },
@@ -21049,12 +21394,12 @@
           [
             317,
             354,
-            705
+            735
           ],
           [
             335,
             372,
-            719
+            749
           ]
         ]
       },
@@ -21091,12 +21436,12 @@
           [
             334.5,
             356,
-            677
+            707
           ],
           [
             349.5,
             370,
-            691
+            721
           ]
         ]
       },
@@ -21133,12 +21478,12 @@
           [
             345,
             357,
-            667
+            697
           ],
           [
             357,
             369,
-            711
+            741
           ]
         ]
       },
@@ -21970,14 +22315,14 @@
         "sistema": "analisis",
         "limites_mm": [
           [
-            322.092,
-            270.968,
+            322,
+            268.853,
             637.23
           ],
           [
             865.613,
             708,
-            778.632
+            783.389
           ]
         ]
       }
@@ -25184,8 +25529,8 @@
           ],
           [
             877.5,
-            712.971,
-            776.487
+            724.802,
+            806.496
           ]
         ]
       }
@@ -26909,222 +27254,6 @@
             388.5,
             882,
             530
-          ]
-        ],
-        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
-      }
-    },
-    "cepex-36505-bypass-vertical-buje": {
-      "comparaciones": {
-        "salttek": {
-          "estado": "nuevo"
-        }
-      },
-      "salttek": {
-        "nombre": "Cepex 36505 · Bypass vertical · Buje",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            264.813,
-            427,
-            474.37
-          ],
-          [
-            287.581,
-            467,
-            515.035
-          ]
-        ],
-        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
-      }
-    },
-    "cepex-36505-bypass-vertical-cuello": {
-      "comparaciones": {
-        "salttek": {
-          "estado": "nuevo"
-        }
-      },
-      "salttek": {
-        "nombre": "Cepex 36505 · Bypass vertical · Cuello",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            282.831,
-            425,
-            474.403
-          ],
-          [
-            306.039,
-            469,
-            519.141
-          ]
-        ],
-        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
-      }
-    },
-    "cepex-36505-bypass-vertical-cuerpo": {
-      "comparaciones": {
-        "salttek": {
-          "estado": "nuevo"
-        }
-      },
-      "salttek": {
-        "nombre": "Cepex 36505 · Bypass vertical · Cuerpo",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            296.57,
-            407,
-            453.867
-          ],
-          [
-            379.43,
-            487,
-            546.633
-          ]
-        ],
-        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
-      }
-    },
-    "cepex-36505-bypass-vertical-distintivo-azul": {
-      "comparaciones": {
-        "salttek": {
-          "estado": "nuevo"
-        }
-      },
-      "salttek": {
-        "nombre": "Cepex 36505 · Bypass vertical · Distintivo azul",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            263.789,
-            441,
-            487.787
-          ],
-          [
-            265.981,
-            453,
-            499.786
-          ]
-        ],
-        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
-      }
-    },
-    "cepex-36505-bypass-vertical-maneta-transversal": {
-      "comparaciones": {
-        "salttek": {
-          "estado": "nuevo"
-        }
-      },
-      "salttek": {
-        "nombre": "Cepex 36505 · Bypass vertical · Maneta transversal",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            264.086,
-            391,
-            478.096
-          ],
-          [
-            280.427,
-            503,
-            510.781
-          ]
-        ],
-        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
-      }
-    },
-    "cepex-36505-bypass-vertical-manguito-superior": {
-      "comparaciones": {
-        "salttek": {
-          "estado": "nuevo"
-        }
-      },
-      "salttek": {
-        "nombre": "Cepex 36505 · Bypass vertical · Manguito superior",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            296.771,
-            410,
-            540.353
-          ],
-          [
-            370.996,
-            484,
-            577.028
-          ]
-        ],
-        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
-      }
-    },
-    "cepex-36505-bypass-vertical-manguito-inferior": {
-      "comparaciones": {
-        "salttek": {
-          "estado": "nuevo"
-        }
-      },
-      "salttek": {
-        "nombre": "Cepex 36505 · Bypass vertical · Manguito inferior",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            305.004,
-            410,
-            423.472
-          ],
-          [
-            379.229,
-            484,
-            460.147
-          ]
-        ],
-        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
-      }
-    },
-    "cepex-36505-bypass-vertical-tuerca-celula": {
-      "comparaciones": {
-        "salttek": {
-          "estado": "nuevo"
-        }
-      },
-      "salttek": {
-        "nombre": "Cepex 36505 · Bypass vertical · Tuerca célula",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            285.373,
-            399,
-            519.492
-          ],
-          [
-            383.406,
-            495,
-            562.513
-          ]
-        ],
-        "referencia": "Cepex STD 36505 · D50 DN40 PN16"
-      }
-    },
-    "cepex-36505-bypass-vertical-tuerca-retorno": {
-      "comparaciones": {
-        "salttek": {
-          "estado": "nuevo"
-        }
-      },
-      "salttek": {
-        "nombre": "Cepex 36505 · Bypass vertical · Tuerca retorno",
-        "sistema": "valvulas",
-        "limites_mm": [
-          [
-            292.594,
-            399,
-            437.987
-          ],
-          [
-            390.627,
-            495,
-            481.008
           ]
         ],
         "referencia": "Cepex STD 36505 · D50 DN40 PN16"

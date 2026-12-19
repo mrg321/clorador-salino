@@ -2,7 +2,7 @@
 import bpy, json, numpy as np
 from pathlib import Path
 src=Path(bpy.data.filepath)
-key={'AS_IS2':'as-is','TO_BE7':'to-be','TO_BE9_SaltTek':'salttek'}[src.stem]
+key={'AS_IS2':'as-is','TO_BE7':'to-be','TO_BE7_muse':'to-be','TO_BE9_SaltTek':'salttek'}[src.stem]
 out=Path(__file__).resolve().parents[1]/'documentacion'/'mediciones'
 rows=json.loads((out/(key+'.json')).read_text(encoding='utf8'))
 def bounds(o,dg):

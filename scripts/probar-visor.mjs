@@ -41,7 +41,7 @@ try{
    await page.waitForSelector(phone?'#catalogue[open] #families button':'[data-key=compare][aria-pressed=true]');
    await page.goto(url);
    await page.waitForSelector('#load[hidden]',{state:'attached'});
-   assert.equal(await page.locator('#count').textContent(),'569 elementos');
+   assert.equal(await page.locator('#count').textContent(),'575 elementos');
    await snap(phone?'mobile':'desktop');
    await click('[data-key=salttek]');
    await page.waitForSelector('[data-key=salttek][aria-pressed=true]');
@@ -71,8 +71,8 @@ try{
    await click('#closeBook');
    await click('[data-key=compare]');
    await page.waitForSelector('[data-key=compare][aria-pressed=true]');
-   assert.equal(await page.locator('#count').textContent(),'534 elementos');
-   assert.deepEqual(await page.locator('[data-filter] b').allTextContents(),['274','256','1','3']);
+   assert.equal(await page.locator('#count').textContent(),'540 elementos');
+   assert.deepEqual(await page.locator('[data-filter] b').allTextContents(),['274','262','1','3']);
    await snap(phone?'comparacion-movil':'comparacion');
    const pin=async (x,y)=>phone?page.touchscreen.tap(x,y):page.mouse.click(x,y);
    if(phone)await pin(191,344);else await pin(558,458);
@@ -84,7 +84,7 @@ try{
    console.log('Propuesta',await page.locator('#name').textContent());
    await click('#clear');
    await click('[data-filter=conservado]');
-   assert.equal(await page.locator('#count').textContent(),'260 elementos');
+   assert.equal(await page.locator('#count').textContent(),'266 elementos');
    await click('[data-view=top]');
    await snap(phone?'cambios-movil':'cambios');
    await click('#palette');await click('#palette');
@@ -103,7 +103,7 @@ try{
    await click('#reset');
    await click('[data-key=to-be]');
    await page.waitForSelector('[data-key=to-be][aria-pressed=true]');
-   assert.equal(await page.locator('#count').textContent(),'569 elementos');
+   assert.equal(await page.locator('#count').textContent(),'575 elementos');
    if(phone)await page.touchscreen.tap(195,435);else await page.mouse.click(830,410);
    await page.waitForSelector('#info');
    await click('#clear');

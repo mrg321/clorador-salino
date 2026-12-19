@@ -14,7 +14,7 @@ Para cambiar el código del visor, editar `src/visor.js` y ejecutar `npm ci` y `
 
 Abre el icono del libro para buscar por marca, equipo o referencia y filtrar por instalación. Selecciona una pieza y pulsa **Ver en 3D**. Desde el visor, **Ficha técnica** vuelve a la familia de la selección.
 
-Las 17 fichas agrupan 534 elementos físicos distintos entre los dos modelos. Los recuentos incluyen tornillos y otras partes individuales. No sirven como cantidades de compra. Las dimensiones XYZ corresponden a la caja envolvente de la pieza seleccionada en los ejes de la escena. Las referencias comerciales orientan el presupuesto y pueden diferir del equipo instalado.
+Las 17 fichas agrupan 540 elementos físicos distintos entre los dos modelos. Los recuentos incluyen tornillos y otras partes individuales. No sirven como cantidades de compra. Las dimensiones XYZ corresponden a la caja envolvente de la pieza seleccionada en los ejes de la escena. Las referencias comerciales orientan el presupuesto y pueden diferir del equipo instalado.
 
 Los textos y enlaces están en `docs/datos/catalogo.json`. La función `family` de `src/catalogo.js` agrupa las piezas. Tras editar cualquiera de ellos, ejecutar `npm run build` y `npm test`. Al cambiar los modelos, revisar las asignaciones si se renombran piezas o cambian las referencias.
 
@@ -45,7 +45,7 @@ Cuando cambia la firma de un objeto físico, Blender calcula la mayor distancia 
 
 ## Regenerar en Windows
 
-Se ha probado con Blender 5.3, Node.js 26 y PowerShell 7. Las fuentes privadas se colocan en `blender/AS_IS2.blend`, `blender/TO_BE7.blend` y `blender/TO_BE9_SaltTek.blend`. Para actualizar el proyecto, sustituir esas copias por las versiones guardadas que se quieran comparar.
+Se ha probado con Blender 5.3, Node.js 26 y PowerShell 7. Las fuentes privadas se colocan en `blender/AS_IS2.blend`, `blender/TO_BE7_muse.blend` y `blender/TO_BE9_SaltTek.blend`. Si no existe `TO_BE7_muse.blend`, la regeneración sigue admitiendo `TO_BE7.blend` como fuente Zodiak anterior. Para actualizar el proyecto, sustituir esas copias por las versiones guardadas que se quieran comparar.
 
 ```powershell
 npm ci --ignore-scripts
