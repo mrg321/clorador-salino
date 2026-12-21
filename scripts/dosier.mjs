@@ -31,7 +31,7 @@ try{
    marca:brand,
    equipo:salt?'PoolClear Salt Tek PREMIUM PL-20':'Zodiac Ei² iQ',
    muestra:salt?'conjunto Aqmatic PSD-2 de dos vasos':'portasondas Microdos y prefiltro EMEC NFILS/60',
-   cambio:salt?'Desplazar el codo y el tubo de entrada al bypass del dosificador para dejar espacio al nuevo montaje. Adaptar el retorno a los impulsores.':'Mantener el codo y el tubo de entrada al bypass del dosificador en su posición actual. Adaptar el retorno a los impulsores.',
+   cambio:salt?'Habría que desplazar el codo y el tubo de entrada al bypass del dosificador para dejar espacio al nuevo montaje y adaptar el retorno a los impulsores. El dosificador actual se queda como respaldo.':'El codo y el tubo de entrada al bypass del dosificador se quedan en su posición actual. Habría que adaptar el retorno a los impulsores.',
    vista:base?base+'?vista='+model:'',
  };
  const fill=text=>text.replace(/@(marca|equipo|muestra|cambio|vista)\b/g,(_,key)=>fields[key]);
@@ -50,7 +50,7 @@ try{
   const bytes=await page.locator('#scene').screenshot({type:'jpeg',quality:94});
   images[k]='data:image/jpeg;base64,'+bytes.toString('base64');
  }
- const links=salt&&base?'<a href="'+base+'?vista=as-is">Estado actual en 3D</a> · <a href="'+base+'?vista=salttek">Propuesta SaltTek en 3D</a>':base?'<a href="'+base+'index.html?vista=compare">Comparar en 3D</a> · <a href="'+base+'index.html?vista=catalogo">Catálogo técnico</a> · <a href="'+base+'presupuesto.html">Solicitud completa</a>':'Podemos facilitar los modelos 3D y coordinar una visita a la instalación.';
+ const links=salt&&base?'<a href="'+base+'?vista=as-is">Estado actual en 3D</a> · <a href="'+base+'?vista=salttek">Propuesta SaltTek en 3D</a>':base?'<a href="'+base+'index.html?vista=compare">Comparar en 3D</a> · <a href="'+base+'index.html?vista=catalogo">Catálogo técnico</a> · <a href="'+base+'presupuesto.html">Solicitud completa</a>':'Puedo facilitaros los modelos 3D y coordinar una visita a la instalación.';
  const template=await readFile('scripts/dosier.html','utf8');
  const source=salt?template.split('<article>')[0].replace('Cloración salina','SaltTek PL-20')+await readFile('scripts/dosier-SaltTek.html','utf8'):template;
  const plumbingHTML=plumbing?template.split('<article>')[0].replace('Cloración salina','Fontanería · '+brand)+fill(await readFile('scripts/fontaneria.html','utf8')):'';
