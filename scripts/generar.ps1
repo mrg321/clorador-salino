@@ -5,7 +5,7 @@ try {
     foreach ($folder in 'documentacion/mediciones','docs/modelos','docs/datos','docs/lib/draco') {
         New-Item -ItemType Directory -Force $folder | Out-Null
     }
-    $sources=@('AS_IS2','TO_BE7','TO_BE9_SaltTek')
+    $sources=@('AS_IS2','TO_BE7','TO_BE10_SaltTek')
     if (Test-Path 'blender/TO_BE7_muse.blend') { $sources[1]='TO_BE7_muse' }
     foreach ($v in $sources) {
         if (!(Test-Path "blender/$v.blend")) {throw "Falta blender/$v.blend"}

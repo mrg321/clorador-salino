@@ -5,7 +5,7 @@ import numpy as np
 
 root=Path(__file__).resolve().parents[1]
 src=Path(bpy.data.filepath)
-key={'AS_IS2':'as-is','TO_BE7':'to-be','TO_BE7_muse':'to-be','TO_BE9_SaltTek':'salttek'}[src.stem]
+key={'AS_IS2':'as-is','TO_BE7':'to-be','TO_BE7_muse':'to-be','TO_BE10_SaltTek':'salttek'}[src.stem]
 assert bpy.app.background and bpy.context.scene.unit_settings.scale_length==1
 def layer(o):
     n=o.name.lower()
